@@ -1,0 +1,5 @@
+# Exact versions of the environment the stored results/ were produced in.
+# Loosen to the floors in pyproject.toml if you only need the library.
+numpy==2.4.6
+scipy==1.18.0
+matplotlib==3.11.1

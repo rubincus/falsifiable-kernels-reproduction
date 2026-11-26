@@ -1,0 +1,188 @@
+{
+  "environment": {
+    "matplotlib": "3.11.1",
+    "numpy": "2.4.6",
+    "python": "3.12.10",
+    "quick": false,
+    "scipy": "1.18.0",
+    "seed": 20260813
+  },
+  "false_rejection_at_independence": 0.0225,
+  "inflation_factor": 6.5,
+  "protocol": {
+    "bands_decades": [
+      2.0,
+      4.0,
+      6.0
+    ],
+    "correlation_decades": [
+      0.0,
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "k_modes": 4,
+    "level": 0.01,
+    "n_replicates": 400,
+    "noise_model": "Ornstein-Uhlenbeck in log10 omega with half the variance shared between the storage and loss channels; total variance identical to the independent case",
+    "points_per_decade": 10,
+    "rel_sigma": 0.02,
+    "seed": 20260813,
+    "thresholds": "calibrated assuming independent errors, as the pipeline does"
+  },
+  "rows": [
+    {
+      "bandwidth_decades": 2.0,
+      "correlation_decades": 0.0,
+      "k_mode_false_rejection": 0.0225,
+      "k_modes": 4,
+      "nominal_level": 0.01,
+      "springpot_false_rejection": 0.0125,
+      "springpot_median_chi_square": 38.21647102830022,
+      "springpot_threshold": 63.127
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "correlation_decades": 0.25,
+      "k_mode_false_rejection": 0.0025,
+      "k_modes": 4,
+      "nominal_level": 0.01,
+      "springpot_false_rejection": 0.0275,
+      "springpot_median_chi_square": 30.490955701658773,
+      "springpot_threshold": 63.127
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "correlation_decades": 0.5,
+      "k_mode_false_rejection": 0.0,
+      "k_modes": 4,
+      "nominal_level": 0.01,
+      "springpot_false_rejection": 0.01,
+      "springpot_median_chi_square": 22.432330530621527,
+      "springpot_threshold": 63.127
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "correlation_decades": 1.0,
+      "k_mode_false_rejection": 0.0,
+      "k_modes": 4,
+      "nominal_level": 0.01,
+      "springpot_false_rejection": 0.0075,
+      "springpot_median_chi_square": 15.61797884303613,
+      "springpot_threshold": 63.127
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "correlation_decades": 2.0,
+      "k_mode_false_rejection": 0.0,
+      "k_modes": 4,
+      "nominal_level": 0.01,
+      "springpot_false_rejection": 0.0,
+      "springpot_median_chi_square": 10.398568171352249,
+      "springpot_threshold": 63.127
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "correlation_decades": 0.0,
+      "k_mode_false_rejection": 0.0175,
+      "k_modes": 4,
+      "nominal_level": 0.01,
+      "springpot_false_rejection": 0.0125,
+      "springpot_median_chi_square": 78.38500439755276,
+      "springpot_threshold": 107.308
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "correlation_decades": 0.25,
+      "k_mode_false_rejection": 0.0025,
+      "k_modes": 4,
+      "nominal_level": 0.01,
+      "springpot_false_rejection": 0.035,
+      "springpot_median_chi_square": 66.37839221668307,
+      "springpot_threshold": 107.308
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "correlation_decades": 0.5,
+      "k_mode_false_rejection": 0.0025,
+      "k_modes": 4,
+      "nominal_level": 0.01,
+      "springpot_false_rejection": 0.0225,
+      "springpot_median_chi_square": 57.76903944343482,
+      "springpot_threshold": 107.308
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "correlation_decades": 1.0,
+      "k_mode_false_rejection": 0.0025,
+      "k_modes": 4,
+      "nominal_level": 0.01,
+      "springpot_false_rejection": 0.0175,
+      "springpot_median_chi_square": 44.09793602360952,
+      "springpot_threshold": 107.308
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "correlation_decades": 2.0,
+      "k_mode_false_rejection": 0.005,
+      "k_modes": 4,
+      "nominal_level": 0.01,
+      "springpot_false_rejection": 0.01,
+      "springpot_median_chi_square": 29.807788655789487,
+      "springpot_threshold": 107.308
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "correlation_decades": 0.0,
+      "k_mode_false_rejection": 0.0225,
+      "k_modes": 4,
+      "nominal_level": 0.01,
+      "springpot_false_rejection": 0.015,
+      "springpot_median_chi_square": 118.82023448248742,
+      "springpot_threshold": 154.805
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "correlation_decades": 0.25,
+      "k_mode_false_rejection": 0.0025,
+      "k_modes": 4,
+      "nominal_level": 0.01,
+      "springpot_false_rejection": 0.065,
+      "springpot_median_chi_square": 105.5838089422871,
+      "springpot_threshold": 154.805
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "correlation_decades": 0.5,
+      "k_mode_false_rejection": 0.0,
+      "k_modes": 4,
+      "nominal_level": 0.01,
+      "springpot_false_rejection": 0.0475,
+      "springpot_median_chi_square": 92.30666055070648,
+      "springpot_threshold": 154.805
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "correlation_decades": 1.0,
+      "k_mode_false_rejection": 0.0025,
+      "k_modes": 4,
+      "nominal_level": 0.01,
+      "springpot_false_rejection": 0.035,
+      "springpot_median_chi_square": 76.79146849796746,
+      "springpot_threshold": 154.805
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "correlation_decades": 2.0,
+      "k_mode_false_rejection": 0.0,
+      "k_modes": 4,
+      "nominal_level": 0.01,
+      "springpot_false_rejection": 0.02,
+      "springpot_median_chi_square": 55.46739950631911,
+      "springpot_threshold": 154.805
+    }
+  ],
+  "wall_clock_seconds": 79.4,
+  "worst_false_rejection": 0.065
+}

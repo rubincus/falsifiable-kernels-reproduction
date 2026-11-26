@@ -1,0 +1,26 @@
+{
+ "0.25": {
+  "correlation_decades": 0.25,
+  "median_band_coverage": 0.9508196721311475,
+  "median_p_value": 0.44,
+  "n_bootstrap": 25,
+  "n_null": 25,
+  "n_realisations": 15,
+  "nominal_level": 0.01,
+  "rejection_high": 0.20388926630434784,
+  "rejection_low": -1.3877787807814457e-17,
+  "rejection_rate": 0.0
+ },
+ "1.0": {
+  "correlation_decades": 1.0,
+  "median_band_coverage": 0.9344262295081968,
+  "median_p_value": 0.52,
+  "n_bootstrap": 25,
+  "n_null": 25,
+  "n_realisations": 15,
+  "nominal_level": 0.01,
+  "rejection_high": 0.20388926630434784,
+  "rejection_low": -1.3877787807814457e-17,
+  "rejection_rate": 0.0
+ }
+}

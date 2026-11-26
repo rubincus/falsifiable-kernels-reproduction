@@ -1,0 +1,38 @@
+{
+  "common_random_numbers": true,
+  "converged_at_unit_step": true,
+  "n_steps": 4096,
+  "n_trajectories": 2000,
+  "note": "a difference well below one Monte Carlo standard error means the central experiment cannot distinguish the two step sizes, so rerunning it at the finer one would change nothing it reports",
+  "observables": {
+    "ageing_ratio": {
+      "coarse": 0.9996421844461847,
+      "difference": -0.00515463872017774,
+      "difference_in_mcse_units": 0.12423537076831147,
+      "fine": 0.994487545726007,
+      "mcse": 0.041490911069044165,
+      "relative_difference": -0.005156483790280899
+    },
+    "ergodicity_breaking": {
+      "coarse": 0.21482678044243014,
+      "difference": 0.0005074812051960309,
+      "difference_in_mcse_units": 0.05350457236429445,
+      "fine": 0.21533426164762617,
+      "mcse": 0.009484819385916476,
+      "relative_difference": 0.0023622809230343005
+    },
+    "kurtosis": {
+      "coarse": 3.5479679321039717,
+      "difference": -0.008361623022335785,
+      "difference_in_mcse_units": 0.03067950609689447,
+      "fine": 3.539606309081636,
+      "mcse": 0.2725475108995379,
+      "relative_difference": -0.0023567357942204624
+    }
+  },
+  "substeps_compared": [
+    1,
+    8
+  ],
+  "worst_difference_in_mcse_units": 0.12423537076831147
+}

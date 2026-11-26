@@ -1,0 +1,208 @@
+{
+  "conditions": {
+    "hard": {
+      "closed_set": {
+        "abstention_rate": 0.005555555555555556,
+        "accuracy": 0.8194444444444444,
+        "accuracy_on_retained": 0.8184357541899442,
+        "selective_risk": [
+          {
+            "accuracy": 0.9444444444444444,
+            "retained_fraction": 0.5
+          },
+          {
+            "accuracy": 0.8650793650793651,
+            "retained_fraction": 0.7
+          },
+          {
+            "accuracy": 0.8271604938271605,
+            "retained_fraction": 0.9
+          },
+          {
+            "accuracy": 0.8194444444444444,
+            "retained_fraction": 1.0
+          }
+        ]
+      },
+      "combined_rule": {
+        "catalogue_flagged_rate": 0.07777777777777778,
+        "ood_flagged_rate": 0.44074074074074077
+      },
+      "open_set": {
+        "auroc": 0.6637448559670781,
+        "average_precision": 0.698030663852057,
+        "catalogue_abstention_rate": 0.005555555555555556,
+        "ood_abstention_rate": 0.3333333333333333,
+        "ood_forced_assignment_rate": 0.6666666666666666
+      },
+      "protocol": {
+        "abstention_quantile": 0.01,
+        "abstention_score": "maximum unnormalised class log-density",
+        "abstention_threshold": -10.385677389935145,
+        "declared_before_test": true,
+        "families": [
+          "CTRW",
+          "fBm",
+          "SBM",
+          "DD"
+        ],
+        "features_used": [
+          "ea_slope",
+          "ta_slope",
+          "log_eb",
+          "kurtosis"
+        ],
+        "label": "hard",
+        "n_calibration_per_family": 60,
+        "n_ood_per_family": 90,
+        "n_step": 256,
+        "n_test_per_family": 90,
+        "n_train_per_family": 120,
+        "ood_families": [
+          "tempered_CTRW",
+          "fBm_smooth_trend",
+          "CTRW_fBm_mixture"
+        ],
+        "reserved_level": 0.01,
+        "reserved_statistic": "ageing",
+        "reserved_window": "first half of each trajectory; features from the second half",
+        "seed": 20260815,
+        "sigma_loc": 0.0
+      },
+      "reserved_falsifier": {
+        "level_nominal": 0.01,
+        "n_correct": 295,
+        "n_errors": 65,
+        "note": "evaluated on every test case, not only on correct predictions; the rate on correct predictions is the calibration check, the rate on errors is the power",
+        "rejection_on_correct": 0.023728813559322035,
+        "rejection_on_errors": 0.2923076923076923,
+        "rejection_on_ood": 0.10740740740740741
+      },
+      "wall_clock_seconds": 3.0
+    },
+    "primary": {
+      "closed_set": {
+        "abstention_rate": 0.011111111111111112,
+        "accuracy": 0.9666666666666667,
+        "accuracy_on_retained": 0.9691011235955056,
+        "selective_risk": [
+          {
+            "accuracy": 1.0,
+            "retained_fraction": 0.5
+          },
+          {
+            "accuracy": 0.9920634920634921,
+            "retained_fraction": 0.7
+          },
+          {
+            "accuracy": 0.9783950617283951,
+            "retained_fraction": 0.9
+          },
+          {
+            "accuracy": 0.9666666666666667,
+            "retained_fraction": 1.0
+          }
+        ]
+      },
+      "combined_rule": {
+        "catalogue_flagged_rate": 0.03888888888888889,
+        "ood_flagged_rate": 0.3962962962962963
+      },
+      "open_set": {
+        "auroc": 0.6612757201646091,
+        "average_precision": 0.6931347354315187,
+        "catalogue_abstention_rate": 0.011111111111111112,
+        "ood_abstention_rate": 0.3333333333333333,
+        "ood_forced_assignment_rate": 0.6666666666666666
+      },
+      "protocol": {
+        "abstention_quantile": 0.01,
+        "abstention_score": "maximum unnormalised class log-density",
+        "abstention_threshold": -5.276863394695446,
+        "declared_before_test": true,
+        "families": [
+          "CTRW",
+          "fBm",
+          "SBM",
+          "DD"
+        ],
+        "features_used": [
+          "ea_slope",
+          "ta_slope",
+          "log_eb",
+          "kurtosis"
+        ],
+        "label": "primary",
+        "n_calibration_per_family": 60,
+        "n_ood_per_family": 90,
+        "n_step": 1024,
+        "n_test_per_family": 90,
+        "n_train_per_family": 120,
+        "ood_families": [
+          "tempered_CTRW",
+          "fBm_smooth_trend",
+          "CTRW_fBm_mixture"
+        ],
+        "reserved_level": 0.01,
+        "reserved_statistic": "ageing",
+        "reserved_window": "first half of each trajectory; features from the second half",
+        "seed": 20260814,
+        "sigma_loc": 0.0
+      },
+      "reserved_falsifier": {
+        "level_nominal": 0.01,
+        "n_correct": 348,
+        "n_errors": 12,
+        "note": "evaluated on every test case, not only on correct predictions; the rate on correct predictions is the calibration check, the rate on errors is the power",
+        "rejection_on_correct": 0.020114942528735632,
+        "rejection_on_errors": 0.3333333333333333,
+        "rejection_on_ood": 0.1259259259259259
+      },
+      "wall_clock_seconds": 12.8
+    }
+  },
+  "environment": {
+    "matplotlib": "3.11.1",
+    "numpy": "2.4.6",
+    "python": "3.12.10",
+    "quick": false,
+    "scipy": "1.18.0",
+    "seed": 20260814
+  },
+  "noise_contrast": {
+    "noise_gain": {
+      "1024": 0.02777777777777779,
+      "256": 0.21111111111111114
+    },
+    "rows": [
+      {
+        "accuracy": 0.9722222222222222,
+        "n_errors": 5,
+        "n_step": 1024,
+        "sigma_loc": 0.0
+      },
+      {
+        "accuracy": 0.7833333333333333,
+        "n_errors": 39,
+        "n_step": 256,
+        "sigma_loc": 0.0
+      },
+      {
+        "accuracy": 1.0,
+        "n_errors": 0,
+        "n_step": 1024,
+        "sigma_loc": 0.2
+      },
+      {
+        "accuracy": 0.9944444444444445,
+        "n_errors": 1,
+        "n_step": 256,
+        "sigma_loc": 0.2
+      }
+    ],
+    "shortening_costs": {
+      "256": 0.18888888888888888
+    }
+  },
+  "note": "the primary condition shows the abstention rule does not fire on catalogue data; the hard condition (T=256, no added noise -- the hardest cell of the declared grid) makes errors common enough that the reserved falsifier's power on them is measurable"
+}

@@ -1,0 +1,101 @@
+{
+ "rows": [
+  {
+   "n_step": 256,
+   "noise_model": "none",
+   "level": 0.0,
+   "accuracy": 0.80390625,
+   "accuracy_se": 0.010156250000000002,
+   "gain_over_clean": 0.0,
+   "gain_se": 0.0,
+   "gain_significant": false,
+   "n_replicates": 8
+  },
+  {
+   "n_step": 256,
+   "noise_model": "localisation",
+   "level": 0.2,
+   "accuracy": 0.99921875,
+   "accuracy_se": 0.0007812499999999972,
+   "gain_over_clean": 0.1953125,
+   "gain_se": 0.010279981196133442,
+   "gain_significant": true,
+   "n_replicates": 8
+  },
+  {
+   "n_step": 256,
+   "noise_model": "scale",
+   "level": 0.2,
+   "accuracy": 0.7984375,
+   "accuracy_se": 0.010004881620988827,
+   "gain_over_clean": -0.005468750000000022,
+   "gain_se": 0.011718750000000003,
+   "gain_significant": false,
+   "n_replicates": 8
+  },
+  {
+   "n_step": 256,
+   "noise_model": "scale",
+   "level": 0.5,
+   "accuracy": 0.784375,
+   "accuracy_se": 0.008435019476647853,
+   "gain_over_clean": -0.01953125,
+   "gain_se": 0.007417468146568418,
+   "gain_significant": true,
+   "n_replicates": 8
+  },
+  {
+   "n_step": 1024,
+   "noise_model": "none",
+   "level": 0.0,
+   "accuracy": 0.97265625,
+   "accuracy_se": 0.0031110178269567737,
+   "gain_over_clean": 0.0,
+   "gain_se": 0.0,
+   "gain_significant": false,
+   "n_replicates": 8
+  },
+  {
+   "n_step": 1024,
+   "noise_model": "localisation",
+   "level": 0.2,
+   "accuracy": 0.99921875,
+   "accuracy_se": 0.0007812499999999972,
+   "gain_over_clean": 0.026562500000000003,
+   "gain_se": 0.0028322717724217675,
+   "gain_significant": true,
+   "n_replicates": 8
+  },
+  {
+   "n_step": 1024,
+   "noise_model": "scale",
+   "level": 0.2,
+   "accuracy": 0.9328124999999999,
+   "accuracy_se": 0.005508465481809407,
+   "gain_over_clean": -0.03984375,
+   "gain_se": 0.005273954174424407,
+   "gain_significant": true,
+   "n_replicates": 8
+  },
+  {
+   "n_step": 1024,
+   "noise_model": "scale",
+   "level": 0.5,
+   "accuracy": 0.8796875,
+   "accuracy_se": 0.008246854107996054,
+   "gain_over_clean": -0.09296874999999998,
+   "gain_se": 0.007226939541322352,
+   "gain_significant": true,
+   "n_replicates": 8
+  }
+ ],
+ "localisation_gain_max": 0.1953125,
+ "localisation_gain_se": 0.010279981196133442,
+ "scale_gain_max": -0.005468750000000022,
+ "scale_gain_se": 0.011718750000000003,
+ "localisation_significantly_positive": true,
+ "scale_significantly_positive": false,
+ "models_separated": true,
+ "scale_helps_at_long_record": false,
+ "note": "the claim under test is that the improvement is specific to additive localisation noise, whose short-lag floor is family-dependent; a multiplicative scale error inflates the same statistic without that floor. Gains are paired within replicate and their standard errors are across independent replicate simulations, which is where most of the variance is."
+}

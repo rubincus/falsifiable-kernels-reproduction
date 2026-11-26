@@ -1,0 +1,55 @@
+{
+  "columns": [
+    "CTRW",
+    "fBm",
+    "SBM",
+    "Diffusing diffusivity"
+  ],
+  "entries": [
+    [
+      "$\\alpha$",
+      "$\\alpha$",
+      "$\\alpha$",
+      "1"
+    ],
+    [
+      "1",
+      "$\\alpha$",
+      "1",
+      "1"
+    ],
+    [
+      "> 0",
+      "0",
+      "$\\to 0$",
+      "$\\to 0$"
+    ],
+    [
+      "yes",
+      "no",
+      "yes",
+      "no"
+    ],
+    [
+      "no",
+      "yes",
+      "yes",
+      "no (finite lag)"
+    ],
+    [
+      "no",
+      "yes",
+      "no",
+      "yes"
+    ]
+  ],
+  "note": "Qualitative asymptotic/finite-window signatures; not classifier scores.",
+  "rows": [
+    "EAMSD exponent",
+    "TAMSD exponent",
+    "Long-time EB",
+    "Ageing",
+    "Gaussian displacement",
+    "Stationary increments"
+  ]
+}

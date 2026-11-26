@@ -1,0 +1,1071 @@
+{
+  "controls": {
+    "modified_binder_tts": {
+      "chi_square": 3186.468954735563,
+      "dof": 100,
+      "headline": "van Gurp-Palmen collapse over 5 isotherm pairs: max separation 22.37 deg",
+      "level": 0.01,
+      "max_delta_separation_deg": 22.36698331303483,
+      "min_overlap_decades": 0.25,
+      "n_comparisons": 100,
+      "n_free_parameters": 0,
+      "n_pairs": 5,
+      "n_pairs_available": 10,
+      "name": "time_temperature_superposition_vgp",
+      "p_value": 0.0,
+      "passed": false,
+      "rms_delta_separation_deg": 5.390631064587748,
+      "statistic": 31.864689547355628
+    },
+    "springpot_control": {
+      "admissibility_a5": {
+        "a5_violation_detected": false,
+        "chi_square_ratio_constrained_to_unconstrained": 0.9999999999999998,
+        "complete_monotonicity_constrained": {
+          "n_points": 60,
+          "negative_points": 0,
+          "non_negative": true,
+          "orders": {
+            "order_1": {
+              "checked_points": 180,
+              "violated": false,
+              "violating_points": 0,
+              "worst_relative": 0.013024436468684864
+            },
+            "order_2": {
+              "checked_points": 180,
+              "violated": false,
+              "violating_points": 0,
+              "worst_relative": 5.032221902840752e-05
+            },
+            "order_3": {
+              "checked_points": 180,
+              "violated": false,
+              "violating_points": 0,
+              "worst_relative": 1.172737370358175e-07
+            }
+          },
+          "step_ratios": [
+            0.1,
+            0.3,
+            1.0
+          ],
+          "violated": false
+        },
+        "complete_monotonicity_unconstrained": {
+          "n_points": 60,
+          "negative_points": 0,
+          "non_negative": true,
+          "orders": {
+            "order_1": {
+              "checked_points": 180,
+              "violated": false,
+              "violating_points": 0,
+              "worst_relative": 0.013024436468685731
+            },
+            "order_2": {
+              "checked_points": 180,
+              "violated": false,
+              "violating_points": 0,
+              "worst_relative": 5.0322219028298574e-05
+            },
+            "order_3": {
+              "checked_points": 180,
+              "violated": false,
+              "violating_points": 0,
+              "worst_relative": 1.1727373703580829e-07
+            }
+          },
+          "step_ratios": [
+            0.1,
+            0.3,
+            1.0
+          ],
+          "violated": false
+        },
+        "constrained": {
+          "admissible_a5": true,
+          "chi_square": 116.45442081342468,
+          "constrained_nonnegative": true,
+          "free_tau": false,
+          "n_active_modes": 15,
+          "n_data": 122,
+          "n_modes": 15,
+          "n_parameters": 15,
+          "negative_weight_fraction": 0.0,
+          "reduced_chi_square": 1.0883590730226604
+        },
+        "tau_grid_size": 15,
+        "tau_max_s": 316.22776601683796,
+        "tau_min_s": 3.1622776601683795e-05,
+        "unconstrained": {
+          "admissible_a5": true,
+          "chi_square": 116.4544208134247,
+          "constrained_nonnegative": false,
+          "free_tau": false,
+          "n_active_modes": 15,
+          "n_data": 122,
+          "n_modes": 15,
+          "n_parameters": 15,
+          "negative_weight_fraction": 0.0,
+          "reduced_chi_square": 1.0883590730226609
+        }
+      },
+      "bandwidth_profile_a6": {
+        "alpha_spread_across_bands": 0.001895662628112138,
+        "alpha_spread_in_sd_units": 1.5622354604131274,
+        "rows": [
+          {
+            "alpha": 0.5996572017965014,
+            "bandwidth_decades": 6.0,
+            "correlation_conventional": -0.3797592790255707,
+            "correlation_pivot": 0.1156109270696808,
+            "magnitude_ref_pa": 1001181.5690282821,
+            "n_points": 61,
+            "omega_ref_rad_s": 10.0,
+            "profile_half_width": 0.0003333333333332966,
+            "reduced_chi_square": 1.057735311496632,
+            "sd_alpha": 0.00041443487385157404
+          },
+          {
+            "alpha": 0.5999500909660902,
+            "bandwidth_decades": 5.0,
+            "correlation_conventional": -0.457465478814103,
+            "correlation_pivot": 0.1362603771536497,
+            "magnitude_ref_pa": 1072554.9602351522,
+            "n_points": 50,
+            "omega_ref_rad_s": 11.220184549012997,
+            "profile_half_width": 0.0004999999999999449,
+            "reduced_chi_square": 1.057013344682296,
+            "sd_alpha": 0.0005394607884204907
+          },
+          {
+            "alpha": 0.6008497518964154,
+            "bandwidth_decades": 4.0,
+            "correlation_conventional": -0.4902040109344737,
+            "correlation_pivot": 0.15992106252342442,
+            "magnitude_ref_pa": 1000811.4221531699,
+            "n_points": 41,
+            "omega_ref_rad_s": 10.0,
+            "profile_half_width": 0.0006666666666667043,
+            "reduced_chi_square": 0.9831067080359863,
+            "sd_alpha": 0.0006949937536537813
+          },
+          {
+            "alpha": 0.6010420503721685,
+            "bandwidth_decades": 3.0,
+            "correlation_conventional": -0.592711050937139,
+            "correlation_pivot": 0.19581876653727098,
+            "magnitude_ref_pa": 1070613.4339214524,
+            "n_points": 30,
+            "omega_ref_rad_s": 11.220184549012997,
+            "profile_half_width": 0.0010000000000000009,
+            "reduced_chi_square": 0.8257497956699055,
+            "sd_alpha": 0.0009993215097768252
+          },
+          {
+            "alpha": 0.5998956607077375,
+            "bandwidth_decades": 2.0,
+            "correlation_conventional": -0.6386801776937929,
+            "correlation_pivot": 0.2297407637067132,
+            "magnitude_ref_pa": 999981.0706645179,
+            "n_points": 21,
+            "omega_ref_rad_s": 10.0,
+            "profile_half_width": 0.0013333333333332975,
+            "reduced_chi_square": 0.722142833571443,
+            "sd_alpha": 0.0014290206512899346
+          },
+          {
+            "alpha": 0.601280268332397,
+            "bandwidth_decades": 1.5,
+            "correlation_conventional": -0.6796560648812535,
+            "correlation_pivot": 0.2593157086738403,
+            "magnitude_ref_pa": 1000511.0290711198,
+            "n_points": 15,
+            "omega_ref_rad_s": 9.999999991266753,
+            "profile_half_width": 0.0018954093599949928,
+            "reduced_chi_square": 0.7608188108870741,
+            "sd_alpha": 0.0018954093599949744
+          },
+          {
+            "alpha": 0.6015528644246135,
+            "bandwidth_decades": 1.0,
+            "correlation_conventional": -0.7307433523784878,
+            "correlation_pivot": 0.28069986651136025,
+            "magnitude_ref_pa": 1075927.364283406,
+            "n_points": 10,
+            "omega_ref_rad_s": 11.220184549012998,
+            "profile_half_width": 0.0025213657176019755,
+            "reduced_chi_square": 0.7698064289752421,
+            "sd_alpha": 0.0025213657176020275
+          }
+        ],
+        "sd_bandwidth_exponent": -1.009102215103663
+      },
+      "data": {
+        "bandwidth_decades": 6.0,
+        "delta_max_deg": 55.762,
+        "delta_min_deg": 52.311,
+        "label": "springpot-control",
+        "median_rel_sigma": 0.02,
+        "n_points": 61,
+        "notes": "pure power law, alpha = 0.60; positive control",
+        "omega_max_rad_s": 10000.0,
+        "omega_min_rad_s": 0.01,
+        "points_per_decade": 10.167,
+        "reference_temperature_c": 25.0,
+        "source": "synthetic"
+      },
+      "falsifiers": {
+        "ageing_direction": {
+          "passed": null,
+          "reason": "no aged curve supplied",
+          "status": "not_run"
+        },
+        "creep_interconversion_2s2p1d": {
+          "beta": 999999.9999999978,
+          "chi_square": 126.93602923092412,
+          "converged": true,
+          "creep_source": {
+            "decades": 4.0,
+            "label": "synthetic-creep",
+            "n_points": 25,
+            "source": "synthetic",
+            "t_max_s": 100.0,
+            "t_min_s": 0.01
+          },
+          "creep_time_decades": 4.0,
+          "delta": 999.9999992401054,
+          "dof": 25,
+          "g_glassy_pa": 999999999999.9955,
+          "h": 0.6036576878893257,
+          "headline": "2s2p1d fit of the sweep predicts J(t) to 2.8 % RMS over 4.0 decades",
+          "k": 0.599654230190892,
+          "level": 0.01,
+          "max_relative_deviation": 0.05849709794182067,
+          "n_creep_points": 25,
+          "n_data": 122,
+          "n_free_parameters_in_creep_channel": 0,
+          "n_parameters": 6,
+          "name": "creep_interconversion_2s2p1d",
+          "newtonian_viscosity_pa_s": 997086371634.1278,
+          "operator": "2s2p1d",
+          "p_value": 0.6595620513678786,
+          "passed": true,
+          "prony_representation_error": 0.0003445224086406906,
+          "reduced_chi_square": 1.0942761140596906,
+          "rms_relative_deviation": 0.02797751294992459,
+          "statistic": 0.8634123205152917,
+          "tau_s": 9.970863716341346e-07
+        },
+        "creep_interconversion_2s2p1d_band": {
+          "band_coverage": 0.92,
+          "band_to_noise_ratio": 1.8150418005450142,
+          "channel": "log creep compliance",
+          "chi_square": 21.272480367896822,
+          "dof": 25,
+          "headline": "2S2P1D fitted to the sweep, uncertainty propagated: 92 % of points inside the 95 % predictive band",
+          "level": 0.01,
+          "median_band_half_width": 0.054451254016350426,
+          "median_measurement_sigma": 0.03,
+          "n_ensemble": 101,
+          "name": "creep_interconversion_2s2p1d_band",
+          "nominal_coverage": 0.95,
+          "operator": "2s2p1d",
+          "p_value": 0.6773217855193534,
+          "passed": true,
+          "statistic": 0.8508992147158729
+        },
+        "creep_interconversion_springpot": {
+          "alpha_from_oscillatory": 0.5996572017965014,
+          "chi_square": 21.363795007401333,
+          "creep_source": {
+            "decades": 4.0,
+            "label": "synthetic-creep",
+            "n_points": 25,
+            "source": "synthetic",
+            "t_max_s": 100.0,
+            "t_min_s": 0.01
+          },
+          "creep_time_decades": 4.0,
+          "dof": 25,
+          "headline": "springpot fit of the sweep predicts J(t) to 2.8 % RMS over 4.0 decades",
+          "level": 0.01,
+          "max_relative_deviation": 0.05986629199967464,
+          "n_creep_points": 25,
+          "n_free_parameters_in_creep_channel": 0,
+          "n_parameters": 2,
+          "name": "creep_interconversion_springpot",
+          "operator": "springpot",
+          "p_value": 0.6721590500252124,
+          "passed": true,
+          "rms_relative_deviation": 0.02788904622290795,
+          "statistic": 0.8545518002960533
+        },
+        "kramers_kronig_2s2p1d": {
+          "beta": 999999.9999999978,
+          "chi_square": 32.367637646219656,
+          "converged": true,
+          "delta": 999.9999984144956,
+          "delta_max_deviation_deg": 1.802490448196309,
+          "delta_rms_deviation_deg": 0.8153740495153274,
+          "dof": 55,
+          "g_glassy_pa": 999999999999.928,
+          "h": 0.6035705219069156,
+          "headline": "2S2P1D fitted to |G*| only (k=0.600, h=0.604) predicts delta to 0.82 deg RMS",
+          "k": 0.599566183744351,
+          "level": 0.01,
+          "median_phase_sigma_deg": 0.770040415690283,
+          "n_data": 61,
+          "n_free_parameters_in_phase_channel": 0,
+          "n_parameters": 6,
+          "n_parameters_borrowed_from_magnitude": 6,
+          "name": "kramers_kronig_2s2p1d",
+          "newtonian_viscosity_pa_s": 997474654548.8892,
+          "operator": "2s2p1d",
+          "p_value": 0.09854020231139289,
+          "passed": true,
+          "reduced_chi_square": 0.5885025026585392,
+          "statistic": 1.2526918004301675,
+          "tau_s": 9.974746545489633e-07
+        },
+        "kramers_kronig_2s2p1d_band": {
+          "band_coverage": 0.9180327868852459,
+          "band_to_noise_ratio": 1.9231055910397643,
+          "channel": "phase",
+          "chi_square": 68.5246824846006,
+          "dof": 61,
+          "headline": "2S2P1D fitted to |G*| only, uncertainty propagated: 92 % of points inside the 95 % predictive band",
+          "level": 0.01,
+          "median_band_half_width": 1.4808690287405675,
+          "median_measurement_sigma": 0.770040415690283,
+          "n_ensemble": 201,
+          "name": "kramers_kronig_2s2p1d_band",
+          "nominal_coverage": 0.95,
+          "operator": "2s2p1d",
+          "p_value": 0.2373334218913162,
+          "passed": true,
+          "statistic": 1.123355450567223
+        },
+        "kramers_kronig_booij_thoone": {
+          "alpha_discrepancy": -0.0008719204703584449,
+          "alpha_from_magnitude": 0.5995689034429988,
+          "alpha_from_mean_phase": 0.6004408239133573,
+          "booij_thoone_window_decades": 0.5,
+          "chi_square": 68.89212892373352,
+          "delta_max_deviation_booij_thoone_deg": 2.66701695622195,
+          "delta_max_deviation_deg": 1.800396628279728,
+          "delta_rms_deviation_booij_thoone_deg": 1.0744205298122662,
+          "delta_rms_deviation_deg": 0.8153481868910004,
+          "dof": 60,
+          "headline": "springpot alpha from |G*| = 0.5996 predicts delta to 0.82 deg RMS",
+          "level": 0.01,
+          "median_phase_sigma_deg": 0.770040415690283,
+          "n_free_parameters_in_phase_channel": 0,
+          "n_parameters_borrowed_from_magnitude": 1,
+          "name": "kramers_kronig_booij_thoone",
+          "operator": "springpot",
+          "p_value": 0.20186695115881642,
+          "passed": true,
+          "sd_alpha_from_magnitude": 0.0004678310422466228,
+          "statistic": 1.148202148728892
+        },
+        "time_temperature_superposition_vgp": {
+          "chi_square": 72.49603234765914,
+          "dof": 100,
+          "headline": "van Gurp-Palmen collapse over 5 isotherm pairs: max separation 1.33 deg",
+          "level": 0.01,
+          "max_delta_separation_deg": 1.3254965734463013,
+          "min_overlap_decades": 0.25,
+          "n_comparisons": 100,
+          "n_free_parameters": 0,
+          "n_pairs": 5,
+          "n_pairs_available": 10,
+          "name": "time_temperature_superposition_vgp",
+          "p_value": 0.9825848720839789,
+          "passed": true,
+          "rms_delta_separation_deg": 0.34839542225710496,
+          "shift_consistency": {
+            "expected_noise_decades": 0.008685889638065035,
+            "log_a_t": [
+              3.3305630718308885,
+              1.53056307183089,
+              0.0,
+              -1.2792264019935082,
+              -2.3608996738545143
+            ],
+            "master_curve_scatter_decades": 0.011758039908604283,
+            "master_curve_span_decades": 8.691462745685403,
+            "reference_index": 2,
+            "reference_temperature_c": 45.0,
+            "scatter_to_noise_ratio": 1.353694370819065,
+            "temperatures_c": [
+              25.0,
+              35.0,
+              45.0,
+              55.0,
+              65.0
+            ],
+            "wlf_c1": 16.27148929796613,
+            "wlf_c2": 117.54407691938385,
+            "wlf_residual_max_decades": 0.017556520092721684,
+            "wlf_residual_rms_decades": 0.00870043757542346
+          },
+          "statistic": 0.7249603234765913
+        }
+      },
+      "label": "springpot-control",
+      "operators": {
+        "2s2p1d": {
+          "beta": 999999.9999999978,
+          "chi_square": 126.93602923092298,
+          "converged": true,
+          "delta": 999.999999462722,
+          "g_glassy_pa": 999999999999.9955,
+          "h": 0.6036576878696862,
+          "k": 0.5996542301713965,
+          "n_data": 122,
+          "n_parameters": 6,
+          "newtonian_viscosity_pa_s": 997086371594.9193,
+          "reduced_chi_square": 1.0942761140596808,
+          "tau_s": 9.97086371594926e-07
+        },
+        "springpot": {
+          "alpha": 0.5996572017965014,
+          "chi_square": 126.92823737959584,
+          "converged": true,
+          "correlation_conventional": -0.3797592790255707,
+          "correlation_pivot": 0.1156109270696808,
+          "decorrelating_omega_ref_rad_s": 6.013167251953984,
+          "delta_predicted_deg": 53.969148161685126,
+          "log_magnitude_ref": 13.81669142948925,
+          "magnitude_ref_pa": 1001181.5690282821,
+          "n_data": 122,
+          "omega_ref_rad_s": 10.0,
+          "quasi_modulus_v_pa_s_alpha": 251684.02123271336,
+          "reduced_chi_square": 1.057735311496632,
+          "sd_alpha": 0.00041443487385157404
+        }
+      },
+      "passivity": {
+        "delta_out_of_range": 0,
+        "max_local_slope": 0.7132262367588176,
+        "min_local_slope": 0.4143487957273173,
+        "n_decreasing_magnitude": 0,
+        "n_points": 61,
+        "negative_loss": 0,
+        "negative_storage": 0,
+        "passive": true
+      },
+      "profile_alpha": {
+        "alpha_hat": 0.5996572017965014,
+        "delta_chi_square": 1.0,
+        "half_width": 0.0003333333333332966,
+        "sd_alpha_curvature": 0.00041443487385157404
+      },
+      "springpot_fit": {
+        "alpha": 0.5996572017965014,
+        "chi_square": 126.92823737959584,
+        "converged": true,
+        "correlation_conventional": -0.3797592790255707,
+        "correlation_pivot": 0.1156109270696808,
+        "decorrelating_omega_ref_rad_s": 6.013167251953984,
+        "delta_predicted_deg": 53.969148161685126,
+        "log_magnitude_ref": 13.81669142948925,
+        "magnitude_ref_pa": 1001181.5690282821,
+        "n_data": 122,
+        "omega_ref_rad_s": 10.0,
+        "quasi_modulus_v_pa_s_alpha": 251684.02123271336,
+        "reduced_chi_square": 1.057735311496632,
+        "sd_alpha": 0.00041443487385157404
+      },
+      "verdict": {
+        "n_falsifiers_run": 7,
+        "n_survived": 7,
+        "not_run": [
+          "ageing_direction"
+        ],
+        "rejected_by": []
+      },
+      "wall_clock_seconds": 61.4
+    }
+  },
+  "environment": {
+    "matplotlib": "3.11.1",
+    "numpy": "2.4.6",
+    "python": "3.12.10",
+    "scipy": "1.18.0",
+    "seed": 20260813,
+    "synthetic_reference_dataset": true
+  },
+  "instrument_inertia_sweep": {
+    "calibration": {
+      "false_positive_rate": 0.01,
+      "monotonicity_threshold": 0.918458665359353,
+      "n_null_replicates": 500,
+      "n_power_replicates": 200,
+      "negative_weight_threshold": 5.639442498458101e-06,
+      "note": "thresholds are the 1-alpha quantiles of the statistics on noise replicates of the uncontaminated curve; an uncalibrated 'any negative weight' rule fires at zero artefact",
+      "null_negative_weight_median": 1.1532310834093672e-06,
+      "power_target": 0.9
+    },
+    "rows": [
+      {
+        "chi_square_constrained": 109.96383924059343,
+        "chi_square_penalty_of_admissibility": 1.0032491888604758,
+        "chi_square_unconstrained": 109.60770311261757,
+        "inertia_fraction_at_max_frequency": 0.0,
+        "min_local_slope": 0.16755155775805974,
+        "monotonicity_power": 0.02,
+        "negative_weight_fraction": 1.208358395573683e-06,
+        "negative_weight_power": 0.03,
+        "passive": true
+      },
+      {
+        "chi_square_constrained": 110.66860332677139,
+        "chi_square_penalty_of_admissibility": 1.0032240780713997,
+        "chi_square_unconstrained": 110.31294577729929,
+        "inertia_fraction_at_max_frequency": 0.02,
+        "min_local_slope": 0.16295678512605605,
+        "monotonicity_power": 0.015,
+        "negative_weight_fraction": 1.170265662682232e-06,
+        "negative_weight_power": 0.04,
+        "passive": true
+      },
+      {
+        "chi_square_constrained": 116.04974708524077,
+        "chi_square_penalty_of_admissibility": 1.003067310667992,
+        "chi_square_unconstrained": 115.69487496104078,
+        "inertia_fraction_at_max_frequency": 0.05,
+        "min_local_slope": 0.130788845294731,
+        "monotonicity_power": 0.02,
+        "negative_weight_fraction": 1.1146138825284127e-06,
+        "negative_weight_power": 0.06,
+        "passive": true
+      },
+      {
+        "chi_square_constrained": 138.00500624862914,
+        "chi_square_penalty_of_admissibility": 1.0049998730046743,
+        "chi_square_unconstrained": 137.3184315297792,
+        "inertia_fraction_at_max_frequency": 0.1,
+        "min_local_slope": 0.06592032746389265,
+        "monotonicity_power": 0.01,
+        "negative_weight_fraction": 0.02376901063255803,
+        "negative_weight_power": 0.7,
+        "passive": true
+      },
+      {
+        "chi_square_constrained": 267.8702311485343,
+        "chi_square_penalty_of_admissibility": 1.13198633498161,
+        "chi_square_unconstrained": 236.6373363976042,
+        "inertia_fraction_at_max_frequency": 0.2,
+        "min_local_slope": -0.07731748162329666,
+        "monotonicity_power": 0.0,
+        "negative_weight_fraction": 0.1408754301356386,
+        "negative_weight_power": 1.0,
+        "passive": false
+      },
+      {
+        "chi_square_constrained": 1200.729426762832,
+        "chi_square_penalty_of_admissibility": 1.6129738869623824,
+        "chi_square_unconstrained": 744.4196316309212,
+        "inertia_fraction_at_max_frequency": 0.4,
+        "min_local_slope": -0.4745033810348899,
+        "monotonicity_power": 0.01,
+        "negative_weight_fraction": 0.24408665693264778,
+        "negative_weight_power": 1.0,
+        "passive": false
+      }
+    ],
+    "smallest_detected_fraction": 0.2,
+    "smallest_monotonicity_fraction": null,
+    "smallest_passivity_fraction": 0.2
+  },
+  "material": {
+    "admissibility_a5": {
+      "a5_violation_detected": true,
+      "chi_square_ratio_constrained_to_unconstrained": 1.0032491888604758,
+      "complete_monotonicity_constrained": {
+        "n_points": 60,
+        "negative_points": 0,
+        "non_negative": true,
+        "orders": {
+          "order_1": {
+            "checked_points": 180,
+            "violated": false,
+            "violating_points": 0,
+            "worst_relative": 0.0038418530339238105
+          },
+          "order_2": {
+            "checked_points": 180,
+            "violated": false,
+            "violating_points": 0,
+            "worst_relative": 1.1478024534597931e-05
+          },
+          "order_3": {
+            "checked_points": 180,
+            "violated": false,
+            "violating_points": 0,
+            "worst_relative": 2.4958483805137423e-08
+          }
+        },
+        "step_ratios": [
+          0.1,
+          0.3,
+          1.0
+        ],
+        "violated": false
+      },
+      "complete_monotonicity_unconstrained": {
+        "n_points": 60,
+        "negative_points": 4,
+        "non_negative": false,
+        "orders": {
+          "order_1": {
+            "checked_points": 180,
+            "violated": true,
+            "violating_points": 10,
+            "worst_relative": -0.9179314873130795
+          },
+          "order_2": {
+            "checked_points": 180,
+            "violated": true,
+            "violating_points": 7,
+            "worst_relative": -0.4298411606437369
+          },
+          "order_3": {
+            "checked_points": 180,
+            "violated": true,
+            "violating_points": 4,
+            "worst_relative": -0.10935370176892915
+          }
+        },
+        "step_ratios": [
+          0.1,
+          0.3,
+          1.0
+        ],
+        "violated": true
+      },
+      "constrained": {
+        "admissible_a5": true,
+        "chi_square": 109.96383924059343,
+        "constrained_nonnegative": true,
+        "free_tau": false,
+        "n_active_modes": 14,
+        "n_data": 122,
+        "n_modes": 15,
+        "n_parameters": 15,
+        "negative_weight_fraction": 0.0,
+        "reduced_chi_square": 1.0276994321550788
+      },
+      "tau_grid_size": 15,
+      "tau_max_s": 316.22776601683796,
+      "tau_min_s": 3.1622776601683795e-05,
+      "unconstrained": {
+        "admissible_a5": false,
+        "chi_square": 109.60770311261757,
+        "constrained_nonnegative": false,
+        "free_tau": false,
+        "n_active_modes": 15,
+        "n_data": 122,
+        "n_modes": 15,
+        "n_parameters": 15,
+        "negative_weight_fraction": 1.208358395573683e-06,
+        "reduced_chi_square": 1.024371057127267
+      }
+    },
+    "bandwidth_profile_a6": {
+      "alpha_spread_across_bands": 0.08955334937160753,
+      "alpha_spread_in_sd_units": 85.45288242177696,
+      "rows": [
+        {
+          "alpha": 0.6788851882432427,
+          "bandwidth_decades": 6.0,
+          "correlation_conventional": -0.20679196503327593,
+          "correlation_pivot": 0.0759018351477819,
+          "magnitude_ref_pa": 3272589.461495268,
+          "n_points": 61,
+          "omega_ref_rad_s": 10.0,
+          "profile_half_width": 0.0003333333333332966,
+          "reduced_chi_square": 1667.8180621860195,
+          "sd_alpha": 0.00038555481749744845
+        },
+        {
+          "alpha": 0.6598131720513996,
+          "bandwidth_decades": 5.0,
+          "correlation_conventional": -0.27294378350483867,
+          "correlation_pivot": 0.08950886460946342,
+          "magnitude_ref_pa": 8536881.15961058,
+          "n_points": 50,
+          "omega_ref_rad_s": 11.220184549012997,
+          "profile_half_width": 0.0003333333333332966,
+          "reduced_chi_square": 1255.6313176079555,
+          "sd_alpha": 0.0004336831184232136
+        },
+        {
+          "alpha": 0.6561718977072996,
+          "bandwidth_decades": 4.0,
+          "correlation_conventional": -0.2940610162094415,
+          "correlation_pivot": 0.13203096461723518,
+          "magnitude_ref_pa": 14357901.124378448,
+          "n_points": 41,
+          "omega_ref_rad_s": 10.0,
+          "profile_half_width": 0.0003333333333332966,
+          "reduced_chi_square": 849.4361432761789,
+          "sd_alpha": 0.0005171946975504824
+        },
+        {
+          "alpha": 0.626166745203381,
+          "bandwidth_decades": 3.0,
+          "correlation_conventional": -0.44110743548633075,
+          "correlation_pivot": 0.15990097244185036,
+          "magnitude_ref_pa": 25789212.91774969,
+          "n_points": 30,
+          "omega_ref_rad_s": 11.220184549012997,
+          "profile_half_width": 0.0006666666666667043,
+          "reduced_chi_square": 385.428154527214,
+          "sd_alpha": 0.0007565453111892587
+        },
+        {
+          "alpha": 0.6228339393235027,
+          "bandwidth_decades": 2.0,
+          "correlation_conventional": -0.5288689103107335,
+          "correlation_pivot": 0.21942550796589058,
+          "magnitude_ref_pa": 31170968.40237205,
+          "n_points": 21,
+          "omega_ref_rad_s": 10.0,
+          "profile_half_width": 0.0010000000000000009,
+          "reduced_chi_square": 149.1157544202332,
+          "sd_alpha": 0.0011703440134567423
+        },
+        {
+          "alpha": 0.6089716152951385,
+          "bandwidth_decades": 1.5,
+          "correlation_conventional": -0.6222788445877037,
+          "correlation_pivot": 0.24035496419919797,
+          "magnitude_ref_pa": 34282408.104059376,
+          "n_points": 15,
+          "omega_ref_rad_s": 9.999999991266753,
+          "profile_half_width": 0.0015072983292503395,
+          "reduced_chi_square": 68.22923104266351,
+          "sd_alpha": 0.001674775921389319
+        },
+        {
+          "alpha": 0.5893318388716352,
+          "bandwidth_decades": 1.0,
+          "correlation_conventional": -0.7247805055605405,
+          "correlation_pivot": 0.23201521611197057,
+          "magnitude_ref_pa": 38786729.86058658,
+          "n_points": 10,
+          "omega_ref_rad_s": 11.220184549012998,
+          "profile_half_width": 0.0021580181742109072,
+          "reduced_chi_square": 24.82515651023729,
+          "sd_alpha": 0.0023977979713454816
+        }
+      ],
+      "sd_bandwidth_exponent": -1.0664543250460754
+    },
+    "data": {
+      "bandwidth_decades": 6.0,
+      "delta_max_deg": 87.018,
+      "delta_min_deg": 16.981,
+      "label": "binder-2s2p1d",
+      "median_rel_sigma": 0.02,
+      "n_points": 61,
+      "notes": "2S2P1D paving-grade binder, unaged",
+      "omega_max_rad_s": 10000.0,
+      "omega_min_rad_s": 0.01,
+      "points_per_decade": 10.167,
+      "reference_temperature_c": 25.0,
+      "source": "synthetic"
+    },
+    "falsifiers": {
+      "ageing_direction": {
+        "alpha_aged": 0.28731094921908423,
+        "alpha_fresh": 0.6788851882432427,
+        "difference": -0.3915742390241585,
+        "direction_as_predicted": true,
+        "headline": "alpha 0.6789 -> 0.2873 on ageing (predicted direction: down)",
+        "level": 0.05,
+        "name": "ageing_direction",
+        "observed_sign": "negative",
+        "p_value": 0.0,
+        "passed": true,
+        "predicted_sign": "negative",
+        "sd_alpha_aged": 0.00032695392988290044,
+        "sd_alpha_fresh": 0.00038555481749744845,
+        "statistic": -774.5955349361343,
+        "z": -774.5955349361343
+      },
+      "creep_interconversion_2s2p1d": {
+        "beta": 12.71890725005672,
+        "chi_square": 120.16364407609511,
+        "converged": true,
+        "creep_source": {
+          "decades": 4.0,
+          "label": "binder-2s2p1d-creep",
+          "n_points": 25,
+          "source": "synthetic",
+          "t_max_s": 100.0,
+          "t_min_s": 0.01
+        },
+        "creep_time_decades": 4.0,
+        "delta": 1.9266975371359154,
+        "dof": 25,
+        "g_glassy_pa": 977634288.7459913,
+        "h": 0.5571844868682221,
+        "headline": "2s2p1d fit of the sweep predicts J(t) to 3.0 % RMS over 4.0 decades",
+        "k": 0.2867771422628984,
+        "level": 0.01,
+        "max_relative_deviation": 0.059667217162466375,
+        "n_creep_points": 25,
+        "n_data": 122,
+        "n_free_parameters_in_creep_channel": 0,
+        "n_parameters": 6,
+        "name": "creep_interconversion_2s2p1d",
+        "newtonian_viscosity_pa_s": 12599121.926948812,
+        "operator": "2s2p1d",
+        "p_value": 0.4916518652715053,
+        "passed": true,
+        "prony_representation_error": 9.937198534260006e-06,
+        "reduced_chi_square": 1.035893483414613,
+        "rms_relative_deviation": 0.03018778217267813,
+        "statistic": 0.9793017420935599,
+        "tau_s": 0.0010132440291635346
+      },
+      "creep_interconversion_2s2p1d_band": {
+        "band_coverage": 0.96,
+        "band_to_noise_ratio": 1.821820524719738,
+        "channel": "log creep compliance",
+        "chi_square": 24.897312695598124,
+        "dof": 25,
+        "headline": "2S2P1D fitted to the sweep, uncertainty propagated: 96 % of points inside the 95 % predictive band",
+        "level": 0.01,
+        "median_band_half_width": 0.05465461574159214,
+        "median_measurement_sigma": 0.03,
+        "n_ensemble": 101,
+        "name": "creep_interconversion_2s2p1d_band",
+        "nominal_coverage": 0.95,
+        "operator": "2s2p1d",
+        "p_value": 0.468140335404993,
+        "passed": true,
+        "statistic": 0.995892507823925
+      },
+      "creep_interconversion_springpot": {
+        "alpha_from_oscillatory": 0.6788851882432427,
+        "chi_square": 128554.83512550306,
+        "creep_source": {
+          "decades": 4.0,
+          "label": "binder-2s2p1d-creep",
+          "n_points": 25,
+          "source": "synthetic",
+          "t_max_s": 100.0,
+          "t_min_s": 0.01
+        },
+        "creep_time_decades": 4.0,
+        "dof": 25,
+        "headline": "springpot fit of the sweep predicts J(t) to 805.6 % RMS over 4.0 decades",
+        "level": 0.01,
+        "max_relative_deviation": 10.542384311796996,
+        "n_creep_points": 25,
+        "n_free_parameters_in_creep_channel": 0,
+        "n_parameters": 2,
+        "name": "creep_interconversion_springpot",
+        "operator": "springpot",
+        "p_value": 0.0,
+        "passed": false,
+        "rms_relative_deviation": 8.056251380581472,
+        "statistic": 5142.193405020123
+      },
+      "kramers_kronig_2s2p1d": {
+        "beta": 623.6344182837202,
+        "chi_square": 43.13050561265566,
+        "converged": true,
+        "delta": 27.03411631431334,
+        "delta_max_deviation_deg": 2.912030241886008,
+        "delta_rms_deviation_deg": 0.8584489443237796,
+        "dof": 55,
+        "g_glassy_pa": 32624920370.167637,
+        "h": 0.5235885605396862,
+        "headline": "2S2P1D fitted to |G*| only (k=0.150, h=0.524) predicts delta to 0.86 deg RMS",
+        "k": 0.14953770411021888,
+        "level": 0.01,
+        "median_phase_sigma_deg": 0.6094688970342468,
+        "n_data": 61,
+        "n_free_parameters_in_phase_channel": 0,
+        "n_parameters": 6,
+        "n_parameters_borrowed_from_magnitude": 6,
+        "name": "kramers_kronig_2s2p1d",
+        "newtonian_viscosity_pa_s": 12501028.731143428,
+        "operator": "2s2p1d",
+        "p_value": 1.6519113576286202e-13,
+        "passed": false,
+        "reduced_chi_square": 0.7841910111391939,
+        "statistic": 3.071119148130429,
+        "tau_s": 6.144212353328225e-07
+      },
+      "kramers_kronig_2s2p1d_band": {
+        "band_coverage": 0.8852459016393442,
+        "band_to_noise_ratio": 1.9145896271017153,
+        "channel": "phase",
+        "chi_square": 146.76447464854684,
+        "dof": 61,
+        "headline": "2S2P1D fitted to |G*| only, uncertainty propagated: 89 % of points inside the 95 % predictive band",
+        "level": 0.01,
+        "median_band_half_width": 1.1668828283028922,
+        "median_measurement_sigma": 0.6094688970342468,
+        "n_ensemble": 201,
+        "name": "kramers_kronig_2s2p1d_band",
+        "nominal_coverage": 0.95,
+        "operator": "2s2p1d",
+        "p_value": 5.003583020619897e-09,
+        "passed": false,
+        "statistic": 2.405974994238473
+      },
+      "kramers_kronig_booij_thoone": {
+        "alpha_discrepancy": -0.00016115279856698805,
+        "alpha_from_magnitude": 0.5966173788914723,
+        "alpha_from_mean_phase": 0.5967785316900392,
+        "booij_thoone_window_decades": 0.5,
+        "chi_square": 781593.0849326147,
+        "delta_max_deviation_booij_thoone_deg": 4.665406013402279,
+        "delta_max_deviation_deg": 36.714898065266844,
+        "delta_rms_deviation_booij_thoone_deg": 1.4520590249778005,
+        "delta_rms_deviation_deg": 23.25022719311997,
+        "dof": 60,
+        "headline": "springpot alpha from |G*| = 0.5966 predicts delta to 23.25 deg RMS",
+        "level": 0.01,
+        "median_phase_sigma_deg": 0.6094688970342468,
+        "n_free_parameters_in_phase_channel": 0,
+        "n_parameters_borrowed_from_magnitude": 1,
+        "name": "kramers_kronig_booij_thoone",
+        "operator": "springpot",
+        "p_value": 0.0,
+        "passed": false,
+        "sd_alpha_from_magnitude": 0.01653512189739916,
+        "statistic": 13026.551415543578
+      },
+      "time_temperature_superposition_vgp": {
+        "chi_square": 72.49603234765914,
+        "dof": 100,
+        "headline": "van Gurp-Palmen collapse over 5 isotherm pairs: max separation 1.33 deg",
+        "level": 0.01,
+        "max_delta_separation_deg": 1.3254965734463013,
+        "min_overlap_decades": 0.25,
+        "n_comparisons": 100,
+        "n_free_parameters": 0,
+        "n_pairs": 5,
+        "n_pairs_available": 10,
+        "name": "time_temperature_superposition_vgp",
+        "p_value": 0.9825848720839789,
+        "passed": true,
+        "rms_delta_separation_deg": 0.34839542225710496,
+        "shift_consistency": {
+          "expected_noise_decades": 0.008685889638065035,
+          "log_a_t": [
+            3.3305630718308885,
+            1.53056307183089,
+            0.0,
+            -1.2792264019935082,
+            -2.3608996738545143
+          ],
+          "master_curve_scatter_decades": 0.011758039908604283,
+          "master_curve_span_decades": 8.691462745685403,
+          "reference_index": 2,
+          "reference_temperature_c": 45.0,
+          "scatter_to_noise_ratio": 1.353694370819065,
+          "temperatures_c": [
+            25.0,
+            35.0,
+            45.0,
+            55.0,
+            65.0
+          ],
+          "wlf_c1": 16.27148929796613,
+          "wlf_c2": 117.54407691938385,
+          "wlf_residual_max_decades": 0.017556520092721684,
+          "wlf_residual_rms_decades": 0.00870043757542346
+        },
+        "statistic": 0.7249603234765913
+      }
+    },
+    "label": "binder-2s2p1d",
+    "operators": {
+      "2s2p1d": {
+        "beta": 12.718910218102174,
+        "chi_square": 120.16364407609524,
+        "converged": true,
+        "delta": 1.9266974224710487,
+        "g_glassy_pa": 977634339.1467704,
+        "h": 0.5571844782570206,
+        "k": 0.2867771232751651,
+        "n_data": 122,
+        "n_parameters": 6,
+        "newtonian_viscosity_pa_s": 12599121.914067931,
+        "reduced_chi_square": 1.035893483414614,
+        "tau_s": 0.0010132437394435641
+      },
+      "springpot": {
+        "alpha": 0.6788851882432427,
+        "chi_square": 200138.16746232234,
+        "converged": true,
+        "correlation_conventional": -0.20679196503327593,
+        "correlation_pivot": 0.0759018351477819,
+        "decorrelating_omega_ref_rad_s": 5.4351710690210355,
+        "delta_predicted_deg": 61.09966694189185,
+        "log_magnitude_ref": 15.001092113747848,
+        "magnitude_ref_pa": 3272589.461495268,
+        "n_data": 122,
+        "omega_ref_rad_s": 10.0,
+        "quasi_modulus_v_pa_s_alpha": 685498.2324131047,
+        "reduced_chi_square": 1667.8180621860195,
+        "sd_alpha": 0.00038555481749744845
+      }
+    },
+    "passivity": {
+      "delta_out_of_range": 0,
+      "max_local_slope": 1.0267526629093062,
+      "min_local_slope": 0.16755155775805974,
+      "n_decreasing_magnitude": 0,
+      "n_points": 61,
+      "negative_loss": 0,
+      "negative_storage": 0,
+      "passive": true
+    },
+    "profile_alpha": {
+      "alpha_hat": 0.6788851882432427,
+      "delta_chi_square": 1.0,
+      "half_width": 0.0003333333333332966,
+      "sd_alpha_curvature": 0.00038555481749744845
+    },
+    "springpot_fit": {
+      "alpha": 0.6788851882432427,
+      "chi_square": 200138.16746232234,
+      "converged": true,
+      "correlation_conventional": -0.20679196503327593,
+      "correlation_pivot": 0.0759018351477819,
+      "decorrelating_omega_ref_rad_s": 5.4351710690210355,
+      "delta_predicted_deg": 61.09966694189185,
+      "log_magnitude_ref": 15.001092113747848,
+      "magnitude_ref_pa": 3272589.461495268,
+      "n_data": 122,
+      "omega_ref_rad_s": 10.0,
+      "quasi_modulus_v_pa_s_alpha": 685498.2324131047,
+      "reduced_chi_square": 1667.8180621860195,
+      "sd_alpha": 0.00038555481749744845
+    },
+    "verdict": {
+      "n_falsifiers_run": 8,
+      "n_survived": 4,
+      "not_run": [],
+      "rejected_by": [
+        "kramers_kronig_booij_thoone",
+        "kramers_kronig_2s2p1d",
+        "kramers_kronig_2s2p1d_band",
+        "creep_interconversion_springpot"
+      ]
+    },
+    "wall_clock_seconds": 34.38
+  }
+}

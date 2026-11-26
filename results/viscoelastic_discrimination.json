@@ -1,0 +1,1694 @@
+{
+  "cells": [
+    {
+      "bandwidth_decades": 1.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 11,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.0,
+      "threshold": 41.6226,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 21,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.01,
+      "threshold": 67.1038,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 31,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.0,
+      "threshold": 94.789,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 41,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.03,
+      "threshold": 111.6973,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 5.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 51,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.01,
+      "threshold": 136.9652,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 61,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 156.6847,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 8.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 81,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.03,
+      "threshold": 193.1661,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 10.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 101,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.015,
+      "threshold": 246.3015,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 11,
+      "noiseless_reduced_chi_square": 0.000124,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.03,
+      "threshold": 34.7472,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 21,
+      "noiseless_reduced_chi_square": 0.000608,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 62.1685,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 31,
+      "noiseless_reduced_chi_square": 0.001954,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 86.9622,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 41,
+      "noiseless_reduced_chi_square": 0.00636,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.01,
+      "threshold": 110.1181,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 5.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 51,
+      "noiseless_reduced_chi_square": 0.020069,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.025,
+      "threshold": 130.3777,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 61,
+      "noiseless_reduced_chi_square": 0.066181,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.04,
+      "threshold": 158.0597,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 8.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 81,
+      "noiseless_reduced_chi_square": 0.722713,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.995,
+      "threshold": 202.7765,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 10.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 101,
+      "noiseless_reduced_chi_square": 6.519594,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 253.4293,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 11,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.01,
+      "threshold": 36.6448,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 21,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.0,
+      "threshold": 62.7121,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 31,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 92.2921,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 41,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.02,
+      "threshold": 106.6478,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 5.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 51,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.02,
+      "threshold": 126.6231,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 61,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 162.8043,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 8.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 81,
+      "noiseless_reduced_chi_square": 3e-06,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.02,
+      "threshold": 198.6846,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 10.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 101,
+      "noiseless_reduced_chi_square": 4.4e-05,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.0,
+      "threshold": 256.1691,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 11,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.01,
+      "threshold": 39.971,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 21,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.02,
+      "threshold": 60.8099,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 31,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.01,
+      "threshold": 86.6022,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 41,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.01,
+      "threshold": 114.7487,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 5.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 51,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.03,
+      "threshold": 126.5432,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 61,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 156.2513,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 8.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 81,
+      "noiseless_reduced_chi_square": 3e-06,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.02,
+      "threshold": 201.333,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 10.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 101,
+      "noiseless_reduced_chi_square": 4.4e-05,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.0,
+      "threshold": 262.6828,
+      "truth": "springpot"
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 11,
+      "noiseless_reduced_chi_square": 66.299356,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 39.1768,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 21,
+      "noiseless_reduced_chi_square": 197.023207,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 67.7945,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 31,
+      "noiseless_reduced_chi_square": 373.918239,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 86.2084,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 41,
+      "noiseless_reduced_chi_square": 703.524402,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 109.0179,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 5.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 51,
+      "noiseless_reduced_chi_square": 1021.772127,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 138.3007,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 61,
+      "noiseless_reduced_chi_square": 1206.165607,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 149.4357,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 8.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 81,
+      "noiseless_reduced_chi_square": 1370.031012,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 201.5403,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 10.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 101,
+      "noiseless_reduced_chi_square": 1437.602714,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 243.0686,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 11,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.035,
+      "threshold": 31.3568,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 21,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.0,
+      "threshold": 59.1847,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 31,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.0,
+      "threshold": 87.7331,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 41,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 109.9243,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 5.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 51,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 128.2682,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 61,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 158.8643,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 8.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 81,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 201.8274,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 10.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 101,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.025,
+      "threshold": 235.3711,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 11,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.015,
+      "threshold": 33.2531,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 21,
+      "noiseless_reduced_chi_square": 4e-06,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 61.1436,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 31,
+      "noiseless_reduced_chi_square": 0.000843,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 80.8618,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 41,
+      "noiseless_reduced_chi_square": 0.021393,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.015,
+      "threshold": 107.5416,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 5.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 51,
+      "noiseless_reduced_chi_square": 0.086565,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.07,
+      "threshold": 128.1679,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 61,
+      "noiseless_reduced_chi_square": 0.16202,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.135,
+      "threshold": 155.5689,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 8.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 81,
+      "noiseless_reduced_chi_square": 0.243155,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.32,
+      "threshold": 202.1276,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 10.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 101,
+      "noiseless_reduced_chi_square": 0.257658,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.595,
+      "threshold": 238.7097,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 11,
+      "noiseless_reduced_chi_square": 1e-05,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.015,
+      "threshold": 34.0751,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 21,
+      "noiseless_reduced_chi_square": 2e-06,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.04,
+      "threshold": 56.3144,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 31,
+      "noiseless_reduced_chi_square": 0.000858,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 85.2836,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 41,
+      "noiseless_reduced_chi_square": 0.021676,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.01,
+      "threshold": 105.7871,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 5.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 51,
+      "noiseless_reduced_chi_square": 0.087478,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.095,
+      "threshold": 127.5847,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 61,
+      "noiseless_reduced_chi_square": 0.163477,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.13,
+      "threshold": 156.8904,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 8.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 81,
+      "noiseless_reduced_chi_square": 0.245335,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.42,
+      "threshold": 198.2646,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 10.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 101,
+      "noiseless_reduced_chi_square": 0.2628,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.565,
+      "threshold": 245.0746,
+      "truth": "havriliak_negami"
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 11,
+      "noiseless_reduced_chi_square": 38.760279,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 37.0605,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 21,
+      "noiseless_reduced_chi_square": 107.11079,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 62.8589,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 31,
+      "noiseless_reduced_chi_square": 188.00653,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 85.9285,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 41,
+      "noiseless_reduced_chi_square": 305.769186,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 110.6431,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 5.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 51,
+      "noiseless_reduced_chi_square": 478.708776,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 133.5428,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 61,
+      "noiseless_reduced_chi_square": 677.639431,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 157.3256,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 8.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 81,
+      "noiseless_reduced_chi_square": 1010.240114,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 198.3906,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 10.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 101,
+      "noiseless_reduced_chi_square": 1209.843718,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 245.0262,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 11,
+      "noiseless_reduced_chi_square": 2.3e-05,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.05,
+      "threshold": 31.2193,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 21,
+      "noiseless_reduced_chi_square": 0.001888,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.02,
+      "threshold": 56.3747,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 31,
+      "noiseless_reduced_chi_square": 0.029159,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.01,
+      "threshold": 92.9121,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 41,
+      "noiseless_reduced_chi_square": 0.177558,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.095,
+      "threshold": 112.7892,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 5.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 51,
+      "noiseless_reduced_chi_square": 0.623615,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.845,
+      "threshold": 137.1961,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 61,
+      "noiseless_reduced_chi_square": 1.586691,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 161.8666,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 8.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 81,
+      "noiseless_reduced_chi_square": 5.081348,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 193.9551,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 10.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 101,
+      "noiseless_reduced_chi_square": 9.052087,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 248.8956,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 11,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.025,
+      "threshold": 31.8155,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 21,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.02,
+      "threshold": 58.2731,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 31,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.055,
+      "threshold": 76.1715,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 41,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.03,
+      "threshold": 103.0505,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 5.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 51,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.015,
+      "threshold": 133.7822,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 61,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.06,
+      "threshold": 141.7907,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 8.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 81,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 197.4329,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 10.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 101,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.01,
+      "threshold": 238.6626,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 11,
+      "noiseless_reduced_chi_square": 3e-06,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.025,
+      "threshold": 33.9786,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 21,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 58.6513,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 31,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.0,
+      "threshold": 90.2683,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 41,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.015,
+      "threshold": 102.7153,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 5.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 51,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 132.3541,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 61,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.01,
+      "threshold": 158.1026,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 8.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 81,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.01,
+      "threshold": 194.1566,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 10.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 101,
+      "noiseless_reduced_chi_square": 4.6e-05,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 239.7258,
+      "truth": "huet_sayegh"
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 11,
+      "noiseless_reduced_chi_square": 39.042467,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 38.4111,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 21,
+      "noiseless_reduced_chi_square": 108.77967,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 64.3855,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 31,
+      "noiseless_reduced_chi_square": 195.108831,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 90.1566,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 41,
+      "noiseless_reduced_chi_square": 341.654066,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 113.096,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 5.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 51,
+      "noiseless_reduced_chi_square": 655.341495,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 141.5532,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 61,
+      "noiseless_reduced_chi_square": 1232.03031,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 154.9493,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 8.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 81,
+      "noiseless_reduced_chi_square": 2027.904644,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 202.8492,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 10.0,
+      "candidate": "springpot",
+      "n_parameters": 2,
+      "n_points": 101,
+      "noiseless_reduced_chi_square": 1935.786079,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 247.542,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 11,
+      "noiseless_reduced_chi_square": 3.2e-05,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.05,
+      "threshold": 29.42,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 21,
+      "noiseless_reduced_chi_square": 0.003301,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.04,
+      "threshold": 57.5638,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 31,
+      "noiseless_reduced_chi_square": 0.07311,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.035,
+      "threshold": 87.0356,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 41,
+      "noiseless_reduced_chi_square": 0.728722,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.92,
+      "threshold": 112.7302,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 5.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 51,
+      "noiseless_reduced_chi_square": 4.744309,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 128.297,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 61,
+      "noiseless_reduced_chi_square": 24.208598,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 161.7,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 8.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 81,
+      "noiseless_reduced_chi_square": 203.599877,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 197.5559,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 10.0,
+      "candidate": "havriliak_negami",
+      "n_parameters": 4,
+      "n_points": 101,
+      "noiseless_reduced_chi_square": 243.147803,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 227.7516,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 11,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.015,
+      "threshold": 36.4318,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 21,
+      "noiseless_reduced_chi_square": 4e-06,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.02,
+      "threshold": 55.4083,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 31,
+      "noiseless_reduced_chi_square": 0.000351,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.01,
+      "threshold": 81.142,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 41,
+      "noiseless_reduced_chi_square": 0.01046,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.04,
+      "threshold": 101.7589,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 5.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 51,
+      "noiseless_reduced_chi_square": 0.112958,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.065,
+      "threshold": 133.5608,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 61,
+      "noiseless_reduced_chi_square": 0.703045,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.99,
+      "threshold": 150.2929,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 8.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 81,
+      "noiseless_reduced_chi_square": 6.583904,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 200.5836,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 10.0,
+      "candidate": "huet_sayegh",
+      "n_parameters": 5,
+      "n_points": 101,
+      "noiseless_reduced_chi_square": 8.408802,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 1.0,
+      "threshold": 232.6753,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 11,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 36.3222,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 21,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.005,
+      "threshold": 59.6332,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 31,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.03,
+      "threshold": 83.5912,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 41,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.02,
+      "threshold": 101.5011,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 5.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 51,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.01,
+      "threshold": 132.0179,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 6.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 61,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.045,
+      "threshold": 146.5991,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 8.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 81,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.04,
+      "threshold": 193.6574,
+      "truth": "2s2p1d"
+    },
+    {
+      "bandwidth_decades": 10.0,
+      "candidate": "2s2p1d",
+      "n_parameters": 6,
+      "n_points": 101,
+      "noiseless_reduced_chi_square": 0.0,
+      "omega_top_rad_s": 1000000.0,
+      "rejection_fraction": 0.03,
+      "threshold": 217.6846,
+      "truth": "2s2p1d"
+    }
+  ],
+  "diagonal_retention": [
+    0.985,
+    0.975,
+    0.99,
+    0.97
+  ],
+  "environment": {
+    "matplotlib": "3.11.1",
+    "numpy": "2.4.6",
+    "python": "3.12.10",
+    "quick": false,
+    "scipy": "1.18.0",
+    "seed": 20260813
+  },
+  "matrix": {
+    "2s2p1d": {
+      "2s2p1d": {
+        "min_band_reject": null,
+        "rejection_fraction_by_band": [
+          0.005,
+          0.005,
+          0.03,
+          0.02,
+          0.01,
+          0.045,
+          0.04,
+          0.03
+        ],
+        "retained_at_widest": 0.97
+      },
+      "havriliak_negami": {
+        "min_band_reject": 4.0,
+        "rejection_fraction_by_band": [
+          0.05,
+          0.04,
+          0.035,
+          0.92,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "retained_at_widest": 0.0
+      },
+      "huet_sayegh": {
+        "min_band_reject": 6.0,
+        "rejection_fraction_by_band": [
+          0.015,
+          0.02,
+          0.01,
+          0.04,
+          0.065,
+          0.99,
+          1.0,
+          1.0
+        ],
+        "retained_at_widest": 0.0
+      },
+      "springpot": {
+        "min_band_reject": 1.0,
+        "rejection_fraction_by_band": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "retained_at_widest": 0.0
+      }
+    },
+    "havriliak_negami": {
+      "2s2p1d": {
+        "min_band_reject": null,
+        "rejection_fraction_by_band": [
+          0.015,
+          0.04,
+          0.005,
+          0.01,
+          0.095,
+          0.13,
+          0.42,
+          0.565
+        ],
+        "retained_at_widest": 0.43500000000000005
+      },
+      "havriliak_negami": {
+        "min_band_reject": null,
+        "rejection_fraction_by_band": [
+          0.035,
+          0.0,
+          0.0,
+          0.005,
+          0.005,
+          0.005,
+          0.005,
+          0.025
+        ],
+        "retained_at_widest": 0.975
+      },
+      "huet_sayegh": {
+        "min_band_reject": null,
+        "rejection_fraction_by_band": [
+          0.015,
+          0.005,
+          0.005,
+          0.015,
+          0.07,
+          0.135,
+          0.32,
+          0.595
+        ],
+        "retained_at_widest": 0.405
+      },
+      "springpot": {
+        "min_band_reject": 1.0,
+        "rejection_fraction_by_band": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "retained_at_widest": 0.0
+      }
+    },
+    "huet_sayegh": {
+      "2s2p1d": {
+        "min_band_reject": null,
+        "rejection_fraction_by_band": [
+          0.025,
+          0.005,
+          0.0,
+          0.015,
+          0.005,
+          0.01,
+          0.01,
+          0.005
+        ],
+        "retained_at_widest": 0.995
+      },
+      "havriliak_negami": {
+        "min_band_reject": 6.0,
+        "rejection_fraction_by_band": [
+          0.05,
+          0.02,
+          0.01,
+          0.095,
+          0.845,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "retained_at_widest": 0.0
+      },
+      "huet_sayegh": {
+        "min_band_reject": null,
+        "rejection_fraction_by_band": [
+          0.025,
+          0.02,
+          0.055,
+          0.03,
+          0.015,
+          0.06,
+          0.005,
+          0.01
+        ],
+        "retained_at_widest": 0.99
+      },
+      "springpot": {
+        "min_band_reject": 1.0,
+        "rejection_fraction_by_band": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "retained_at_widest": 0.0
+      }
+    },
+    "springpot": {
+      "2s2p1d": {
+        "min_band_reject": null,
+        "rejection_fraction_by_band": [
+          0.01,
+          0.02,
+          0.01,
+          0.01,
+          0.03,
+          0.005,
+          0.02,
+          0.0
+        ],
+        "retained_at_widest": 1.0
+      },
+      "havriliak_negami": {
+        "min_band_reject": 8.0,
+        "rejection_fraction_by_band": [
+          0.03,
+          0.005,
+          0.005,
+          0.01,
+          0.025,
+          0.04,
+          0.995,
+          1.0
+        ],
+        "retained_at_widest": 0.0
+      },
+      "huet_sayegh": {
+        "min_band_reject": null,
+        "rejection_fraction_by_band": [
+          0.01,
+          0.0,
+          0.005,
+          0.02,
+          0.02,
+          0.005,
+          0.02,
+          0.0
+        ],
+        "retained_at_widest": 1.0
+      },
+      "springpot": {
+        "min_band_reject": null,
+        "rejection_fraction_by_band": [
+          0.0,
+          0.01,
+          0.0,
+          0.03,
+          0.01,
+          0.005,
+          0.03,
+          0.015
+        ],
+        "retained_at_widest": 0.985
+      }
+    }
+  },
+  "protocol": {
+    "band_anchor": "high-frequency end fixed; the band extends downwards",
+    "bands_decades": [
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      8.0,
+      10.0
+    ],
+    "calibration": "parametric bootstrap under the candidate's best in-band fit",
+    "catalogue": [
+      "springpot",
+      "havriliak_negami",
+      "huet_sayegh",
+      "2s2p1d"
+    ],
+    "level": 0.01,
+    "n_parameters": {
+      "2s2p1d": 6,
+      "havriliak_negami": 4,
+      "huet_sayegh": 5,
+      "springpot": 2
+    },
+    "n_replicates": 200,
+    "omega_top_rad_s": 1000000.0,
+    "points_per_decade": 10,
+    "power_target": 0.9,
+    "rel_sigma": 0.02,
+    "seed": 20260813
+  },
+  "wall_clock_seconds": 686.3
+}

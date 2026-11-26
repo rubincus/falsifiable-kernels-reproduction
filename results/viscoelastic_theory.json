@@ -1,0 +1,348 @@
+{
+  "binder_slope": {
+    "band_decades": 6.0,
+    "factor": 5.110702980914197,
+    "slope_max": 0.9715875673679241,
+    "slope_min": 0.19010840015479194
+  },
+  "by_alpha": {
+    "0.30": {
+      "bound_slope": -0.9176886519805014,
+      "crossover_band_decades": 2.921037730889007,
+      "minimum_band_for_inside_decades": 0.9912774452709883,
+      "omega_star_shift_decades": 0.49563872263549413,
+      "simulated_slope": -0.9249398420707806
+    },
+    "0.60": {
+      "bound_slope": -0.9834975783837955,
+      "crossover_band_decades": 2.4847831070075426,
+      "minimum_band_for_inside_decades": 0.4433127504376513,
+      "omega_star_shift_decades": -0.22165637521882564,
+      "simulated_slope": -1.024904792151157
+    },
+    "0.80": {
+      "bound_slope": -0.7931942440740989,
+      "crossover_band_decades": 4.02046352180977,
+      "minimum_band_for_inside_decades": 1.8779029461462904,
+      "omega_star_shift_decades": -0.9389514730731452,
+      "simulated_slope": -0.761462325728795
+    }
+  },
+  "cells": [
+    {
+      "alpha": 0.3,
+      "alpha_sd_bound": 0.0020562799649007273,
+      "alpha_sd_simulated": 0.0020611183002902556,
+      "bandwidth_decades": 1.0,
+      "n_points": 11,
+      "omega_star_fits": 31.298739031536027,
+      "omega_star_formula": 31.306803158817324,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": -0.0002575838625358262,
+      "ratio": 1.0023529555664186
+    },
+    {
+      "alpha": 0.3,
+      "alpha_sd_bound": 0.0015977610385418915,
+      "alpha_sd_simulated": 0.001667074347417899,
+      "bandwidth_decades": 1.5,
+      "n_points": 16,
+      "omega_star_fits": 31.32560853345364,
+      "omega_star_formula": 31.306803158817324,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": 0.0006006801314371035,
+      "ratio": 1.0433815240226803
+    },
+    {
+      "alpha": 0.3,
+      "alpha_sd_bound": 0.0012910399727353965,
+      "alpha_sd_simulated": 0.0012634690735822986,
+      "bandwidth_decades": 2.0,
+      "n_points": 21,
+      "omega_star_fits": 31.272745280781407,
+      "omega_star_formula": 31.306803158817324,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": -0.001087874666191313,
+      "ratio": 0.9786444264040238
+    },
+    {
+      "alpha": 0.3,
+      "alpha_sd_bound": 0.0010673493846525748,
+      "alpha_sd_simulated": 0.0010102511642241785,
+      "bandwidth_decades": 2.5,
+      "n_points": 26,
+      "omega_star_fits": 31.29926289654399,
+      "omega_star_formula": 31.306803158817324,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": -0.00024085059835343703,
+      "ratio": 0.9465046579410529
+    },
+    {
+      "alpha": 0.3,
+      "alpha_sd_bound": 0.0008973889222767689,
+      "alpha_sd_simulated": 0.000934175773284721,
+      "bandwidth_decades": 3.0,
+      "n_points": 31,
+      "omega_star_fits": 31.32486708287537,
+      "omega_star_formula": 31.306803158817353,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": 0.0005769967622175631,
+      "ratio": 1.040993208289913
+    },
+    {
+      "alpha": 0.3,
+      "alpha_sd_bound": 0.000660175356731958,
+      "alpha_sd_simulated": 0.0006540509087194973,
+      "bandwidth_decades": 4.0,
+      "n_points": 41,
+      "omega_star_fits": 31.31701371558908,
+      "omega_star_formula": 31.306803158817324,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": 0.00032614498260841174,
+      "ratio": 0.9907229981397998
+    },
+    {
+      "alpha": 0.3,
+      "alpha_sd_bound": 0.0005069802911033447,
+      "alpha_sd_simulated": 0.0005049205604058077,
+      "bandwidth_decades": 5.0,
+      "n_points": 51,
+      "omega_star_fits": 31.319810188215193,
+      "omega_star_formula": 31.306803158817324,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": 0.0004154697409342045,
+      "ratio": 0.9959372568644542
+    },
+    {
+      "alpha": 0.3,
+      "alpha_sd_bound": 0.0004028215778781627,
+      "alpha_sd_simulated": 0.0004026325992543977,
+      "bandwidth_decades": 6.0,
+      "n_points": 61,
+      "omega_star_fits": 31.310232763825727,
+      "omega_star_formula": 31.306803158817324,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": 0.00010954823432474114,
+      "ratio": 0.9995308627090922
+    },
+    {
+      "alpha": 0.6,
+      "alpha_sd_bound": 0.002362314368775201,
+      "alpha_sd_simulated": 0.002300275655213688,
+      "bandwidth_decades": 1.0,
+      "n_points": 11,
+      "omega_star_fits": 6.003675712812933,
+      "omega_star_formula": 6.002658339243578,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": 0.0001694871691604316,
+      "ratio": 0.9737381635647087
+    },
+    {
+      "alpha": 0.6,
+      "alpha_sd_bound": 0.0018008123120456891,
+      "alpha_sd_simulated": 0.0018350330653805866,
+      "bandwidth_decades": 1.5,
+      "n_points": 16,
+      "omega_star_fits": 5.998020286226474,
+      "omega_star_formula": 6.002658339243578,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": -0.0007726665012369738,
+      "ratio": 1.019002953892526
+    },
+    {
+      "alpha": 0.6,
+      "alpha_sd_bound": 0.0014277678918513702,
+      "alpha_sd_simulated": 0.0014811460694427916,
+      "bandwidth_decades": 2.0,
+      "n_points": 21,
+      "omega_star_fits": 6.00459097102921,
+      "omega_star_formula": 6.002658339243578,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": 0.00032196264994732715,
+      "ratio": 1.037385752891674
+    },
+    {
+      "alpha": 0.6,
+      "alpha_sd_bound": 0.0011606527697985449,
+      "alpha_sd_simulated": 0.0011470169390495884,
+      "bandwidth_decades": 2.5,
+      "n_points": 26,
+      "omega_star_fits": 6.003858111321993,
+      "omega_star_formula": 6.002658339243578,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": 0.00019987345782634947,
+      "ratio": 0.988251584708385
+    },
+    {
+      "alpha": 0.6,
+      "alpha_sd_bound": 0.0009621352851285332,
+      "alpha_sd_simulated": 0.0009912862103300813,
+      "bandwidth_decades": 3.0,
+      "n_points": 31,
+      "omega_star_fits": 6.0012224561321466,
+      "omega_star_formula": 6.002658339243581,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": -0.00023920786929465532,
+      "ratio": 1.0302981562490494
+    },
+    {
+      "alpha": 0.6,
+      "alpha_sd_bound": 0.0006932315265200842,
+      "alpha_sd_simulated": 0.0006396478851384469,
+      "bandwidth_decades": 4.0,
+      "n_points": 41,
+      "omega_star_fits": 6.003102214060672,
+      "omega_star_formula": 6.002658339243578,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": 7.394637375757185e-05,
+      "ratio": 0.9227045520410491
+    },
+    {
+      "alpha": 0.6,
+      "alpha_sd_bound": 0.0005252321751567385,
+      "alpha_sd_simulated": 0.00046593701714000814,
+      "bandwidth_decades": 5.0,
+      "n_points": 51,
+      "omega_star_fits": 6.001567188212626,
+      "omega_star_formula": 6.002658339243576,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": -0.0001817779672410591,
+      "ratio": 0.8871067675946629
+    },
+    {
+      "alpha": 0.6,
+      "alpha_sd_bound": 0.0004136276291600398,
+      "alpha_sd_simulated": 0.0004084071494730856,
+      "bandwidth_decades": 6.0,
+      "n_points": 61,
+      "omega_star_fits": 6.003264036117443,
+      "omega_star_formula": 6.002658339243578,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": 0.00010090477245805474,
+      "ratio": 0.9873787935840855
+    },
+    {
+      "alpha": 0.8,
+      "alpha_sd_bound": 0.00153945540818388,
+      "alpha_sd_simulated": 0.0015006548856742264,
+      "bandwidth_decades": 1.0,
+      "n_points": 11,
+      "omega_star_fits": 1.1484220678454569,
+      "omega_star_formula": 1.1509289835472185,
+      "omega_star_inside": false,
+      "omega_star_relative_difference": -0.0021781671481025944,
+      "ratio": 0.9747959425759352
+    },
+    {
+      "alpha": 0.8,
+      "alpha_sd_bound": 0.001229547059267951,
+      "alpha_sd_simulated": 0.001211534949574486,
+      "bandwidth_decades": 1.5,
+      "n_points": 16,
+      "omega_star_fits": 1.1506272242037636,
+      "omega_star_formula": 1.1509289835472185,
+      "omega_star_inside": false,
+      "omega_star_relative_difference": -0.00026218763083440955,
+      "ratio": 0.9853506138234441
+    },
+    {
+      "alpha": 0.8,
+      "alpha_sd_bound": 0.0010238236251807237,
+      "alpha_sd_simulated": 0.0009751095048616801,
+      "bandwidth_decades": 2.0,
+      "n_points": 21,
+      "omega_star_fits": 1.151109281198099,
+      "omega_star_formula": 1.1509289835472185,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": 0.0001566540190209853,
+      "ratio": 0.9524194215478816
+    },
+    {
+      "alpha": 0.8,
+      "alpha_sd_bound": 0.0008716689997936727,
+      "alpha_sd_simulated": 0.0008769266591186232,
+      "bandwidth_decades": 2.5,
+      "n_points": 26,
+      "omega_star_fits": 1.1501245584205622,
+      "omega_star_formula": 1.1509289835472185,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": -0.0006989355018039989,
+      "ratio": 1.0060317153944847
+    },
+    {
+      "alpha": 0.8,
+      "alpha_sd_bound": 0.0007528377190308729,
+      "alpha_sd_simulated": 0.0007469054554923296,
+      "bandwidth_decades": 3.0,
+      "n_points": 31,
+      "omega_star_fits": 1.1516270366740664,
+      "omega_star_formula": 1.1509289835472192,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": 0.0006065127708365647,
+      "ratio": 0.992120129758934
+    },
+    {
+      "alpha": 0.8,
+      "alpha_sd_bound": 0.000578731624642114,
+      "alpha_sd_simulated": 0.000604070614143223,
+      "bandwidth_decades": 4.0,
+      "n_points": 41,
+      "omega_star_fits": 1.150473739066273,
+      "omega_star_formula": 1.1509289835472185,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": -0.0003955452399352355,
+      "ratio": 1.0437836614108975
+    },
+    {
+      "alpha": 0.8,
+      "alpha_sd_bound": 0.0004588104363937579,
+      "alpha_sd_simulated": 0.00047236539248449096,
+      "bandwidth_decades": 5.0,
+      "n_points": 51,
+      "omega_star_fits": 1.1501055067371357,
+      "omega_star_formula": 1.150928983547218,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": -0.0007154888110857405,
+      "ratio": 1.0295436960790927
+    },
+    {
+      "alpha": 0.8,
+      "alpha_sd_bound": 0.00037290680648913404,
+      "alpha_sd_simulated": 0.0003732786624704264,
+      "bandwidth_decades": 6.0,
+      "n_points": 61,
+      "omega_star_fits": 1.1509312184079956,
+      "omega_star_formula": 1.1509289835472185,
+      "omega_star_inside": true,
+      "omega_star_relative_difference": 1.941788597692451e-06,
+      "ratio": 1.0009971820702157
+    }
+  ],
+  "protocol": {
+    "error_model": "independent multiplicative log-normal error on G' and G''",
+    "points_per_decade": 10,
+    "rel_sigma": 0.02,
+    "source": "results/viscoelastic_identifiability.json"
+  },
+  "recheck": {
+    "alpha": 0.6,
+    "alpha_sd": 0.0005373544038595503,
+    "alpha_sd_bound": 0.0005252321751567385,
+    "bandwidth_decades": 5.0,
+    "monte_carlo_relative_se": 0.011181737692078706,
+    "n_replicates": 4000,
+    "production_ratio": 0.8871067675946629,
+    "ratio": 1.0230797526811723,
+    "seed": 20261124
+  },
+  "summary": {
+    "cells_below_one": 14,
+    "cells_with_omega_star_outside": 2,
+    "cells_within_five_percent": 21,
+    "monte_carlo_relative_se": 0.03539961627023943,
+    "n_cells": 24,
+    "omega_star_max_relative_difference": 0.0021781671481025944,
+    "ratio_max": 1.0437836614108975,
+    "ratio_min": 0.8871067675946629
+  }
+}

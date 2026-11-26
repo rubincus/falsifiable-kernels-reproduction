@@ -1,0 +1,62 @@
+{
+  "binder": [
+    {
+      "band_coverage": 0.8360655737704918,
+      "calibration": "threshold simulated under the fitted operator with the same error structure",
+      "chi_square": 74.13937688109138,
+      "correlation_decades": 0.25,
+      "headline": "phase band under error correlated over 0.25 decades: 84 % coverage, chi-square 74.1 against a simulated threshold of 126.0",
+      "level": 0.01,
+      "n_ensemble": 21,
+      "n_null": 20,
+      "name": "kramers_kronig_2s2p1d_band_correlated",
+      "nominal_coverage": 0.95,
+      "null_median_chi_square": 41.95645047381636,
+      "null_median_coverage": 0.9262295081967213,
+      "operator": "2s2p1d",
+      "p_value": 0.1,
+      "passed": true,
+      "simulated_threshold": 125.99108063114313,
+      "statistic": 1.2153996210014981
+    }
+  ],
+  "control": [
+    {
+      "band_coverage": 0.8688524590163934,
+      "calibration": "threshold simulated under the fitted operator with the same error structure",
+      "chi_square": 52.921842932781274,
+      "correlation_decades": 0.25,
+      "headline": "phase band under error correlated over 0.25 decades: 87 % coverage, chi-square 52.9 against a simulated threshold of 43.9",
+      "level": 0.01,
+      "n_ensemble": 21,
+      "n_null": 20,
+      "name": "kramers_kronig_2s2p1d_band_correlated",
+      "nominal_coverage": 0.95,
+      "null_median_chi_square": 29.575570436890622,
+      "null_median_coverage": 0.9508196721311475,
+      "operator": "2s2p1d",
+      "p_value": 0.0,
+      "passed": false,
+      "simulated_threshold": 43.86276887443308,
+      "statistic": 0.8675711956193651
+    }
+  ],
+  "environment": {
+    "matplotlib": "3.11.1",
+    "numpy": "2.4.6",
+    "python": "3.12.10",
+    "quick": true,
+    "scipy": "1.18.0",
+    "seed": 20260816
+  },
+  "protocol": {
+    "correlation_decades": [
+      0.25
+    ],
+    "declared_before_running": true,
+    "n_bootstrap": 20,
+    "n_null": 20,
+    "seed": 20260816
+  },
+  "wall_clock_seconds": 179.6
+}

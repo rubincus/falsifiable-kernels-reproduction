@@ -1,0 +1,312 @@
+{
+  "dense_grid_max_chi_square": 7.098634906479658e-22,
+  "environment": {
+    "matplotlib": "3.11.1",
+    "numpy": "2.4.6",
+    "python": "3.12.10",
+    "quick": false,
+    "scipy": "1.18.0",
+    "seed": 20260813
+  },
+  "median_relative_gain": 3.980722658748865e-09,
+  "n_cells": 27,
+  "n_improved": 0,
+  "protocol": {
+    "bands_decades": [
+      1.5,
+      2.5,
+      4.0
+    ],
+    "curves": "noise-free",
+    "dense_grid_modes": 200,
+    "improvement_tolerance": 0.05,
+    "k_modes": [
+      3,
+      4,
+      5
+    ],
+    "n_starts_few": 2,
+    "n_starts_many": 24,
+    "note": "a positive gain means the production setting missed the better optimum, which would make the Q1 thresholds anti-conservative",
+    "seed": 20260813,
+    "truths": [
+      "springpot_alpha_0.60",
+      "springpot_alpha_0.30",
+      "2s2p1d_binder"
+    ]
+  },
+  "rows": [
+    {
+      "bandwidth_decades": 1.5,
+      "chi_square_dense_grid": 1.1410084133116715e-26,
+      "chi_square_few_starts": 38.19286257153254,
+      "chi_square_many_starts": 38.19286228387303,
+      "improved": false,
+      "k": 3,
+      "relative_gain": 7.531760752150358e-09,
+      "truth": "springpot_alpha_0.60"
+    },
+    {
+      "bandwidth_decades": 2.5,
+      "chi_square_dense_grid": 4.150039450186699e-26,
+      "chi_square_few_starts": 701.4935871295845,
+      "chi_square_many_starts": 701.4935867623959,
+      "improved": false,
+      "k": 3,
+      "relative_gain": 5.234382713984654e-10,
+      "truth": "springpot_alpha_0.60"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "chi_square_dense_grid": 7.012657903052707e-26,
+      "chi_square_few_starts": 7226.1210654283095,
+      "chi_square_many_starts": 7226.1210652340005,
+      "improved": false,
+      "k": 3,
+      "relative_gain": 2.688980627378405e-11,
+      "truth": "springpot_alpha_0.60"
+    },
+    {
+      "bandwidth_decades": 1.5,
+      "chi_square_dense_grid": 1.1410084133116715e-26,
+      "chi_square_few_starts": 1.8283552195740973,
+      "chi_square_many_starts": 1.8283550468335004,
+      "improved": false,
+      "k": 4,
+      "relative_gain": 9.447868504340953e-08,
+      "truth": "springpot_alpha_0.60"
+    },
+    {
+      "bandwidth_decades": 2.5,
+      "chi_square_dense_grid": 4.150039450186699e-26,
+      "chi_square_few_starts": 71.7558828109785,
+      "chi_square_many_starts": 71.75588252327721,
+      "improved": false,
+      "k": 4,
+      "relative_gain": 4.009445444495888e-09,
+      "truth": "springpot_alpha_0.60"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "chi_square_dense_grid": 7.012657903052707e-26,
+      "chi_square_few_starts": 1426.0753227613789,
+      "chi_square_many_starts": 1426.0753227520363,
+      "improved": false,
+      "k": 4,
+      "relative_gain": 6.55123667114337e-12,
+      "truth": "springpot_alpha_0.60"
+    },
+    {
+      "bandwidth_decades": 1.5,
+      "chi_square_dense_grid": 1.1410084133116715e-26,
+      "chi_square_few_starts": 0.08102100159315824,
+      "chi_square_many_starts": 0.08102053779007143,
+      "improved": false,
+      "k": 5,
+      "relative_gain": 5.724479797725098e-06,
+      "truth": "springpot_alpha_0.60"
+    },
+    {
+      "bandwidth_decades": 2.5,
+      "chi_square_dense_grid": 4.150039450186699e-26,
+      "chi_square_few_starts": 7.6835385208795905,
+      "chi_square_many_starts": 7.683533505581126,
+      "improved": false,
+      "k": 5,
+      "relative_gain": 6.527329108716221e-07,
+      "truth": "springpot_alpha_0.60"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "chi_square_dense_grid": 7.012657903052707e-26,
+      "chi_square_few_starts": 276.76026803968716,
+      "chi_square_many_starts": 276.76026787058595,
+      "improved": false,
+      "k": 5,
+      "relative_gain": 6.110024904586896e-10,
+      "truth": "springpot_alpha_0.60"
+    },
+    {
+      "bandwidth_decades": 1.5,
+      "chi_square_dense_grid": 4.594325912007173e-27,
+      "chi_square_few_starts": 30.421823547897162,
+      "chi_square_many_starts": 30.421823025695662,
+      "improved": false,
+      "k": 3,
+      "relative_gain": 1.7165358250055528e-08,
+      "truth": "springpot_alpha_0.30"
+    },
+    {
+      "bandwidth_decades": 2.5,
+      "chi_square_dense_grid": 3.7739888255791184e-22,
+      "chi_square_few_starts": 648.6620688406865,
+      "chi_square_many_starts": 648.6620687456248,
+      "improved": false,
+      "k": 3,
+      "relative_gain": 1.4655049992557309e-10,
+      "truth": "springpot_alpha_0.30"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "chi_square_dense_grid": 7.098634906479658e-22,
+      "chi_square_few_starts": 7525.367446297266,
+      "chi_square_many_starts": 7525.36744520748,
+      "improved": false,
+      "k": 3,
+      "relative_gain": 1.4481494269505612e-10,
+      "truth": "springpot_alpha_0.30"
+    },
+    {
+      "bandwidth_decades": 1.5,
+      "chi_square_dense_grid": 4.594325912007173e-27,
+      "chi_square_few_starts": 1.7252354450834773,
+      "chi_square_many_starts": 1.7252352879274262,
+      "improved": false,
+      "k": 4,
+      "relative_gain": 9.109252392735699e-08,
+      "truth": "springpot_alpha_0.30"
+    },
+    {
+      "bandwidth_decades": 2.5,
+      "chi_square_dense_grid": 3.7739888255791184e-22,
+      "chi_square_few_starts": 60.85911722552126,
+      "chi_square_many_starts": 60.85911685514476,
+      "improved": false,
+      "k": 4,
+      "relative_gain": 6.085801345082733e-09,
+      "truth": "springpot_alpha_0.30"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "chi_square_dense_grid": 7.098634906479658e-22,
+      "chi_square_few_starts": 1366.1904551860719,
+      "chi_square_many_starts": 1366.190454951435,
+      "improved": false,
+      "k": 4,
+      "relative_gain": 1.7174538091735803e-10,
+      "truth": "springpot_alpha_0.30"
+    },
+    {
+      "bandwidth_decades": 1.5,
+      "chi_square_dense_grid": 4.594325912007173e-27,
+      "chi_square_few_starts": 0.08223340034690282,
+      "chi_square_many_starts": 0.08223233599068312,
+      "improved": false,
+      "k": 5,
+      "relative_gain": 1.2943113323924053e-05,
+      "truth": "springpot_alpha_0.30"
+    },
+    {
+      "bandwidth_decades": 2.5,
+      "chi_square_dense_grid": 3.7739888255791184e-22,
+      "chi_square_few_starts": 7.090868739351706,
+      "chi_square_many_starts": 7.090868739351706,
+      "improved": false,
+      "k": 5,
+      "relative_gain": 0.0,
+      "truth": "springpot_alpha_0.30"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "chi_square_dense_grid": 7.098634906479658e-22,
+      "chi_square_few_starts": 249.98561536874846,
+      "chi_square_many_starts": 249.9856150257095,
+      "improved": false,
+      "k": 5,
+      "relative_gain": 1.3722347497966596e-09,
+      "truth": "springpot_alpha_0.30"
+    },
+    {
+      "bandwidth_decades": 1.5,
+      "chi_square_dense_grid": 6.007964654163226e-27,
+      "chi_square_few_starts": 18.728633966450342,
+      "chi_square_many_starts": 18.728633891896845,
+      "improved": false,
+      "k": 3,
+      "relative_gain": 3.980722658748865e-09,
+      "truth": "2s2p1d_binder"
+    },
+    {
+      "bandwidth_decades": 2.5,
+      "chi_square_dense_grid": 1.0349855076499675e-26,
+      "chi_square_few_starts": 369.25406346976,
+      "chi_square_many_starts": 369.25406341379744,
+      "improved": false,
+      "k": 3,
+      "relative_gain": 1.515557410967367e-10,
+      "truth": "2s2p1d_binder"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "chi_square_dense_grid": 1.608518940181852e-24,
+      "chi_square_few_starts": 4476.352032669205,
+      "chi_square_many_starts": 4476.352032428328,
+      "improved": false,
+      "k": 3,
+      "relative_gain": 5.381099196901682e-11,
+      "truth": "2s2p1d_binder"
+    },
+    {
+      "bandwidth_decades": 1.5,
+      "chi_square_dense_grid": 6.007964654163226e-27,
+      "chi_square_few_starts": 1.0254941822583292,
+      "chi_square_many_starts": 1.0254940880238803,
+      "improved": false,
+      "k": 4,
+      "relative_gain": 9.189174404017237e-08,
+      "truth": "2s2p1d_binder"
+    },
+    {
+      "bandwidth_decades": 2.5,
+      "chi_square_dense_grid": 1.0349855076499675e-26,
+      "chi_square_few_starts": 35.155179184154015,
+      "chi_square_many_starts": 35.155178859924135,
+      "improved": false,
+      "k": 4,
+      "relative_gain": 9.22281973245114e-09,
+      "truth": "2s2p1d_binder"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "chi_square_dense_grid": 1.608518940181852e-24,
+      "chi_square_few_starts": 814.1771809574241,
+      "chi_square_many_starts": 814.1771803709565,
+      "improved": false,
+      "k": 4,
+      "relative_gain": 7.203192985319792e-10,
+      "truth": "2s2p1d_binder"
+    },
+    {
+      "bandwidth_decades": 1.5,
+      "chi_square_dense_grid": 6.007964654163226e-27,
+      "chi_square_few_starts": 0.04727280478024823,
+      "chi_square_many_starts": 0.04727257010404133,
+      "improved": false,
+      "k": 5,
+      "relative_gain": 4.964296237311893e-06,
+      "truth": "2s2p1d_binder"
+    },
+    {
+      "bandwidth_decades": 2.5,
+      "chi_square_dense_grid": 1.0349855076499675e-26,
+      "chi_square_few_starts": 3.6897693334946142,
+      "chi_square_many_starts": 3.6897690133586183,
+      "improved": false,
+      "k": 5,
+      "relative_gain": 8.676314614811709e-08,
+      "truth": "2s2p1d_binder"
+    },
+    {
+      "bandwidth_decades": 4.0,
+      "chi_square_dense_grid": 1.608518940181852e-24,
+      "chi_square_few_starts": 145.20839981760912,
+      "chi_square_many_starts": 145.20839960973208,
+      "improved": false,
+      "k": 5,
+      "relative_gain": 1.4315772140895323e-09,
+      "truth": "2s2p1d_binder"
+    }
+  ],
+  "wall_clock_seconds": 43.2,
+  "worst_relative_gain": 1.2943113323924053e-05
+}

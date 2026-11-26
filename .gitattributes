@@ -1,0 +1,3 @@
+# Software S1 is written with LF line ends; keep them on every platform so
+# that SHA256SUMS.txt verifies after a checkout.
+* text=auto eol=lf

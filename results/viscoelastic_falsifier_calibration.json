@@ -1,0 +1,102 @@
+{
+ "environment": {
+  "matplotlib": "3.11.1",
+  "numpy": "2.4.6",
+  "python": "3.12.10",
+  "quick": false,
+  "scipy": "1.18.0",
+  "seed": 20260818
+ },
+ "protocol": {
+  "n_bootstrap": 100,
+  "n_realisations": 100,
+  "nominal_level": 0.01,
+  "power_condition": "instrument inertia at 0.25 of the top of the band",
+  "seed": 20260818,
+  "truth": "REFERENCE_BINDER (a 2S2P1D), so every rejection under 'none' is false"
+ },
+ "rows": [
+  {
+   "band_rejection_high": 0.19812268002908368,
+   "band_rejection_low": 0.06999337365267776,
+   "band_rejection_rate": 0.12,
+   "contamination": "none",
+   "ensemble_channel": "magnitude",
+   "median_band_coverage": 0.9344262295081968,
+   "median_p_value": 0.616980883517809,
+   "n_realisations": 100,
+   "nominal_level": 0.01,
+   "point_rejection_rate": 0.82
+  },
+  {
+   "band_rejection_high": 0.8073053908233518,
+   "band_rejection_low": 0.6356769977376873,
+   "band_rejection_rate": 0.73,
+   "contamination": "none",
+   "ensemble_channel": "complex",
+   "median_band_coverage": 0.819672131147541,
+   "median_p_value": 1.408582397384214e-05,
+   "n_realisations": 100,
+   "nominal_level": 0.01,
+   "point_rejection_rate": 0.82
+  },
+  {
+   "band_rejection_high": 0.9999999999999999,
+   "band_rejection_low": 0.9630051925239981,
+   "band_rejection_rate": 1.0,
+   "contamination": "inertia",
+   "ensemble_channel": "magnitude",
+   "median_band_coverage": 0.7049180327868853,
+   "median_p_value": 2.0893286050507285e-189,
+   "n_realisations": 100,
+   "nominal_level": 0.01,
+   "point_rejection_rate": 1.0
+  },
+  {
+   "band_rejection_high": 0.9999999999999999,
+   "band_rejection_low": 0.9630051925239981,
+   "band_rejection_rate": 1.0,
+   "contamination": "inertia",
+   "ensemble_channel": "complex",
+   "median_band_coverage": 0.6065573770491803,
+   "median_p_value": 0.0,
+   "n_realisations": 100,
+   "nominal_level": 0.01,
+   "point_rejection_rate": 1.0
+  }
+ ],
+ "simulated_null": {
+  "correlation_decades": 0.0,
+  "median_band_coverage": 0.9016393442622951,
+  "median_p_value": 0.46,
+  "n_bootstrap": 25,
+  "n_null": 25,
+  "n_realisations": 20,
+  "nominal_level": 0.01,
+  "rejection_high": 0.16113012549493322,
+  "rejection_low": -1.3877787807814457e-17,
+  "rejection_rate": 0.0
+ },
+ "springpot_audit": {
+  "binder": {
+   "median_chi_square_per_dof": 13030.813073211695,
+   "n_realisations": 200,
+   "rejection_rate": 1.0
+  },
+  "reading": "falsifier 1 on the springpot: level at nominal on springpot data, full power on binder data.  The same construction on the 2S2P1D fails its level, and the difference between the two operators is identifiability.",
+  "springpot": {
+   "median_chi_square_per_dof": 1.0138923376983437,
+   "n_realisations": 200,
+   "rejection_rate": 0.025
+  }
+ },
+ "verdict": {
+  "corrected_level": 0.12,
+  "corrected_power": 1.0,
+  "level_restored": false,
+  "power_retained": true,
+  "published_level": 0.73,
+  "published_power": 1.0
+ },
+ "wall_clock_seconds": 11668.5
+}

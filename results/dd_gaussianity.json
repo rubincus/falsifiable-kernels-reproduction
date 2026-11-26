@@ -1,0 +1,121 @@
+{
+ "tau": 200.0,
+ "grid": [
+  {
+   "record_length": 256,
+   "lag": 128,
+   "lag_over_tau": 0.64,
+   "closed_form": 4.087187259178669
+  },
+  {
+   "record_length": 1024,
+   "lag": 512,
+   "lag_over_tau": 2.56,
+   "closed_form": 1.8887219343086268
+  },
+  {
+   "record_length": 4096,
+   "lag": 2048,
+   "lag_over_tau": 10.24,
+   "closed_form": 0.5573272705443022
+  }
+ ],
+ "check": {
+  "25": {
+   "mean": 4.836776489008943,
+   "mcse": 0.21840561859857388,
+   "sd_single": 0.9767396197086071,
+   "from_integral": 5.4866046437671105,
+   "from_integral_mcse": 0.052809194831339154,
+   "closed_form": 5.529750349709741
+  },
+  "100": {
+   "mean": 4.077110394820343,
+   "mcse": 0.23985268557329634,
+   "sd_single": 1.0726538190555475,
+   "from_integral": 4.381200521488085,
+   "from_integral_mcse": 0.061463563376514006,
+   "closed_form": 4.414553294057308
+  },
+  "200": {
+   "mean": 3.61078879695307,
+   "mcse": 0.26825340791945823,
+   "sd_single": 1.1996657106077782,
+   "from_integral": 3.412121120861623,
+   "from_integral_mcse": 0.04480393642236187,
+   "closed_form": 3.4060058497098376
+  },
+  "512": {
+   "mean": 1.934289388747636,
+   "mcse": 0.12251797693061674,
+   "sd_single": 0.5479170497652202,
+   "from_integral": 1.885016035019421,
+   "from_integral_mcse": 0.02179353305762037,
+   "closed_form": 1.8887219343086268
+  },
+  "2048": {
+   "mean": 0.5308293211817353,
+   "mcse": 0.04795386854304877,
+   "sd_single": 0.2144562196926917,
+   "from_integral": 0.5560192947133054,
+   "from_integral_mcse": 0.007290512137870501,
+   "closed_form": 0.5573272705443022
+  }
+ },
+ "check_count": 2000,
+ "check_batches": 20,
+ "check_max_deviation_mcse": 0.8170112435993082,
+ "single_experiment": {
+  "50": {
+   "128": {
+    "sd_single": 2.408793300815369,
+    "mean_estimate": 2.368376181045834,
+    "resolved_at_two_sd": false
+   },
+   "512": {
+    "sd_single": 1.7097728748332381,
+    "mean_estimate": 1.132641936088515,
+    "resolved_at_two_sd": false
+   },
+   "2048": {
+    "sd_single": 0.9488379687496347,
+    "mean_estimate": 0.27603509499970325,
+    "resolved_at_two_sd": false
+   }
+  },
+  "200": {
+   "128": {
+    "sd_single": 2.0904648770072023,
+    "mean_estimate": 3.3490982338832453,
+    "resolved_at_two_sd": false
+   },
+   "512": {
+    "sd_single": 1.49271357769449,
+    "mean_estimate": 1.5877890520722906,
+    "resolved_at_two_sd": false
+   },
+   "2048": {
+    "sd_single": 0.5828266656862371,
+    "mean_estimate": 0.5092309425863573,
+    "resolved_at_two_sd": false
+   }
+  }
+ },
+ "longest_lag": 2048,
+ "central": {
+  "lag": 2048,
+  "lag_over_tau": 10.24,
+  "n_trajectories": 2000,
+  "measured_excess": 0.5178390444470806,
+  "mcse": 0.2033357154666193,
+  "closed_form": 0.5573272705443022
+ },
+ "at_tau": 3.4060058497098376,
+ "environment": {
+  "python": "3.12.10",
+  "numpy": "2.4.6",
+  "scipy": "1.18.0",
+  "matplotlib": "3.11.1",
+  "seed": 20261123
+ }
+}

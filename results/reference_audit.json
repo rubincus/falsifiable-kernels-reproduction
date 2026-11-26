@@ -1,0 +1,1204 @@
+{
+  "bibliography": "paper\\references.bib",
+  "records": 120,
+  "with_doi": 115,
+  "verified": 115,
+  "failures": 0,
+  "items": [
+    {
+      "key": "bingham1987",
+      "type": "book",
+      "doi": "10.1017/CBO9780511721434",
+      "title": "Regular Variation",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Regular Variation",
+      "crossref_type": "monograph"
+    },
+    {
+      "key": "caputo1967",
+      "type": "article",
+      "doi": "10.1111/j.1365-246x.1967.tb02303.x",
+      "title": "Linear Models of Dissipation whose {Q} is almost Frequency {Independent--II}",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Linear Models of Dissipation whose Q is almost Frequency Independent--II",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "marriott1979",
+      "type": "article",
+      "doi": "10.2307/2346816",
+      "title": "Barnard's {M}onte {C}arlo tests: how many simulations?",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Barnard's Monte Carlo Tests: How Many Simulations?",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "dufour2006",
+      "type": "article",
+      "doi": "10.1016/j.jeconom.2005.06.007",
+      "title": "Monte {C}arlo tests with nuisance parameters: a general approach to finite-sample inference and nonstandard asymptotics",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Monte Carlo tests with nuisance parameters: A general approach to finite-sample inference and nonstandard asymptotics",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "davison1997",
+      "type": "book",
+      "doi": "10.1017/CBO9780511802843",
+      "title": "Bootstrap Methods and their Application",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Bootstrap Methods and their Application",
+      "crossref_type": "monograph"
+    },
+    {
+      "key": "besag1991",
+      "type": "article",
+      "doi": "10.1093/biomet/78.2.301",
+      "title": "Sequential {M}onte {C}arlo p-values",
+      "status": "verified",
+      "similarity": 0.939,
+      "crossref_title": "Sequential Monte Carlo\n                    <i>p</i>\n                    -values",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "metzlerweiss2025",
+      "type": "article",
+      "doi": "10.1039/D5CP01378J",
+      "title": "Discriminating stochastic processes for the assessment of materials properties by diffusion measurements",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Discriminating stochastic processes for the assessment of materials properties by diffusion measurements",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "metzler2000",
+      "type": "article",
+      "doi": "10.1016/s0370-1573(00)00070-3",
+      "title": "The random walk's guide to anomalous diffusion: a fractional dynamics approach",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "The random walk's guide to anomalous diffusion: a fractional dynamics approach",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "allagui2021",
+      "type": "article",
+      "doi": "10.1038/s41598-021-92568-3",
+      "title": "Possibility of information encoding/decoding using the memory effect in fractional-order capacitive devices",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Possibility of information encoding/decoding using the memory effect in fractional-order capacitive devices",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "fan2023",
+      "type": "article",
+      "doi": "10.1088/1402-4896/acc3cb",
+      "title": "Data-driven discovery of {Caputo} fractional order systems",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Data-driven discovery of Caputo fractional order systems",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "pang2019",
+      "type": "article",
+      "doi": "10.1137/18m1229845",
+      "title": "{fPINNs}: Fractional Physics-Informed Neural Networks",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "fPINNs: Fractional Physics-Informed Neural Networks",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "ma2023",
+      "type": "article",
+      "doi": "10.1016/j.chaos.2023.114238",
+      "title": "{PMNN}: Physical model-driven neural network for solving time-fractional differential equations",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "PMNN: Physical model-driven neural network for solving time-fractional differential equations",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "calatayud2024",
+      "type": "article",
+      "doi": "10.1016/j.chaos.2024.115263",
+      "title": "On the interpretation of {Caputo} fractional compartmental models",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "On the interpretation of Caputo fractional compartmental models",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "diethelm2020",
+      "type": "article",
+      "doi": "10.1515/fca-2020-0032",
+      "title": "Why Fractional Derivatives with Nonsingular Kernels Should Not Be Used",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Why Fractional Derivatives with Nonsingular Kernels Should Not Be Used",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "mainardi2010",
+      "type": "book",
+      "doi": "10.1142/p614",
+      "title": "Fractional Calculus and Waves in Linear Viscoelasticity",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Fractional Calculus and Waves in Linear Viscoelasticity",
+      "crossref_type": "monograph"
+    },
+    {
+      "key": "tarasov2010",
+      "type": "book",
+      "doi": "10.1007/978-3-642-14003-7",
+      "title": "Fractional Dynamics",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Fractional Dynamics",
+      "crossref_type": "book"
+    },
+    {
+      "key": "ding2021",
+      "type": "article",
+      "doi": "10.3390/e23010110",
+      "title": "Applications of Distributed-Order Fractional Operators: A Review",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Applications of Distributed-Order Fractional Operators: A Review",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "thapa2018",
+      "type": "article",
+      "doi": "10.1039/c8cp04043e",
+      "title": "Bayesian analysis of single-particle tracking data using the nested-sampling algorithm: maximum-likelihood model selection applied to stochastic-diffusivity data",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Bayesian analysis of single-particle tracking data using the nested-sampling algorithm: maximum-likelihood model selection applied to stochastic-diffusivity data",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "lovejoy2013",
+      "type": "book",
+      "doi": "10.1017/cbo9781139093811",
+      "title": "The Weather and Climate: Emergent Laws and Multifractal Cascades",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "The Weather and Climate: Emergent Laws and Multifractal Cascades",
+      "crossref_type": "monograph"
+    },
+    {
+      "key": "scher1975",
+      "type": "article",
+      "doi": "10.1103/physrevb.12.2455",
+      "title": "Anomalous transit-time dispersion in amorphous solids",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Anomalous transit-time dispersion in amorphous solids",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "klafter1980",
+      "type": "article",
+      "doi": "10.1103/physrevlett.44.55",
+      "title": "Derivation of the Continuous-Time Random-Walk Equation",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Derivation of the Continuous-Time Random-Walk Equation",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "bouchaud1990",
+      "type": "article",
+      "doi": "10.1016/0370-1573(90)90099-n",
+      "title": "Anomalous diffusion in disordered media: Statistical mechanisms, models and physical applications",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Anomalous diffusion in disordered media: Statistical mechanisms, models and physical applications",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "hilfer1995",
+      "type": "article",
+      "doi": "10.1103/physreve.51.r848",
+      "title": "Fractional master equations and fractal time random walks",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Fractional master equations and fractal time random walks",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "barkai2000",
+      "type": "article",
+      "doi": "10.1103/physreve.61.132",
+      "title": "From continuous time random walks to the fractional Fokker-Planck equation",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "From continuous time random walks to the fractional Fokker-Planck equation",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "kubo1966",
+      "type": "article",
+      "doi": "10.1088/0034-4885/29/1/306",
+      "title": "The fluctuation-dissipation theorem",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "The fluctuation-dissipation theorem",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "mori1965",
+      "type": "article",
+      "doi": "10.1143/ptp.33.423",
+      "title": "Transport, Collective Motion, and {Brownian} Motion",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Transport, Collective Motion, and Brownian Motion",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "goychuk2012",
+      "type": "incollection",
+      "doi": "10.1002/9781118197714.ch5",
+      "title": "Viscoelastic Subdiffusion: Generalized {Langevin} Equation Approach",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Viscoelastic Subdiffusion: Generalized Langevin Equation Approach",
+      "crossref_type": "other"
+    },
+    {
+      "key": "sandev2018",
+      "type": "article",
+      "doi": "10.1515/fca-2018-0002",
+      "title": "From continuous time random walks to the generalized diffusion equation",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "From continuous time random walks to the generalized diffusion equation",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "metzler2004",
+      "type": "article",
+      "doi": "10.1088/0305-4470/37/31/r01",
+      "title": "The restaurant at the end of the random walk: recent developments in the description of anomalous transport by fractional dynamics",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "The restaurant at the end of the random walk: recent developments in the description of anomalous transport by fractional dynamics",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "metzler2014",
+      "type": "article",
+      "doi": "10.1039/c4cp03465a",
+      "title": "Anomalous diffusion models and their properties: non-stationarity, non-ergodicity, and ageing at the centenary of single particle tracking",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Anomalous diffusion models and their properties: non-stationarity, non-ergodicity, and ageing at the centenary of single particle tracking",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "sokolov2012",
+      "type": "article",
+      "doi": "10.1039/c2sm25701g",
+      "title": "Models of anomalous diffusion in crowded environments",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Models of anomalous diffusion in crowded environments",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "hofling2013",
+      "type": "article",
+      "doi": "10.1088/0034-4885/76/4/046602",
+      "title": "Anomalous transport in the crowded world of biological cells",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Anomalous transport in the crowded world of biological cells",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "evangelista2018",
+      "type": "book",
+      "doi": "10.1017/9781316534649",
+      "title": "Fractional Diffusion Equations and Anomalous Diffusion",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Fractional Diffusion Equations and Anomalous Diffusion",
+      "crossref_type": "monograph"
+    },
+    {
+      "key": "he2008",
+      "type": "article",
+      "doi": "10.1103/physrevlett.101.058101",
+      "title": "Random Time-Scale Invariant Diffusion and Transport Coefficients",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Random Time-Scale Invariant Diffusion and Transport Coefficients",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "burov2011",
+      "type": "article",
+      "doi": "10.1039/c0cp01879a",
+      "title": "Single particle tracking in systems showing anomalous diffusion: the role of weak ergodicity breaking",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Single particle tracking in systems showing anomalous diffusion: the role of weak ergodicity breaking",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "chubynsky2014",
+      "type": "article",
+      "doi": "10.1103/physrevlett.113.098302",
+      "title": "Diffusing Diffusivity: A Model for Anomalous, yet {Brownian}, Diffusion",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Diffusing Diffusivity: A Model for Anomalous, yet Brownian, Diffusion",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "chechkin2017",
+      "type": "article",
+      "doi": "10.1103/physrevx.7.021002",
+      "title": "{Brownian} yet Non-Gaussian Diffusion: From Superstatistics to Subordination of Diffusing Diffusivities",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Brownian yet Non-Gaussian Diffusion: From Superstatistics to Subordination of Diffusing Diffusivities",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "ortigueira2018",
+      "type": "article",
+      "doi": "10.1016/j.cnsns.2017.12.001",
+      "title": "A critical analysis of the {Caputo--Fabrizio} operator",
+      "status": "verified",
+      "similarity": 0.99,
+      "crossref_title": "A critical analysis of the Caputo–Fabrizio operator",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "tarasov2018",
+      "type": "article",
+      "doi": "10.1016/j.cnsns.2018.02.019",
+      "title": "No nonlocality. No fractional derivative",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "No nonlocality. No fractional derivative",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "giusti2018",
+      "type": "article",
+      "doi": "10.1007/s11071-018-4289-8",
+      "title": "A comment on some new definitions of fractional derivative",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "A comment on some new definitions of fractional derivative",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "hanyga2020",
+      "type": "article",
+      "doi": "10.1515/fca-2020-0008",
+      "title": "A Comment on a Controversial Issue: A Generalized Fractional Derivative Cannot Have a Regular Kernel",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "A Comment on a Controversial Issue: A Generalized Fractional Derivative Cannot Have a Regular Kernel",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "luchko2021",
+      "type": "article",
+      "doi": "10.3390/math9060594",
+      "title": "General Fractional Integrals and Derivatives with the {Sonine} Kernels",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "General Fractional Integrals and Derivatives with the Sonine Kernels",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "luchko2021b",
+      "type": "article",
+      "doi": "10.1515/fca-2021-0016",
+      "title": "Operational Calculus for the General Fractional Derivative and Its Applications",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Operational Calculus for the General Fractional Derivative and Its Applications",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "garra2018",
+      "type": "article",
+      "doi": "10.1016/j.cnsns.2017.08.018",
+      "title": "The {Prabhakar} or three parameter {Mittag--Leffler} function: Theory and application",
+      "status": "verified",
+      "similarity": 0.994,
+      "crossref_title": "The Prabhakar or three parameter Mittag–Leffler function: Theory and application",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "giusti2020",
+      "type": "article",
+      "doi": "10.1515/fca-2020-0002",
+      "title": "A Practical Guide to {Prabhakar} Fractional Calculus",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "A Practical Guide to Prabhakar Fractional Calculus",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "garrappa2016",
+      "type": "article",
+      "doi": "10.1515/fca-2016-0060",
+      "title": "Models of Dielectric Relaxation Based on Completely Monotone Functions",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Models of Dielectric Relaxation Based on Completely Monotone Functions",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "schiessel1995",
+      "type": "article",
+      "doi": "10.1088/0305-4470/28/23/012",
+      "title": "Generalized viscoelastic models: their fractional equations with solutions",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Generalized viscoelastic models: their fractional equations with solutions",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "mainardi2020",
+      "type": "article",
+      "doi": "10.3390/e22121359",
+      "title": "Why the {Mittag--Leffler} Function Can Be Considered the Queen Function of the Fractional Calculus?",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Why the Mittag-Leffler Function Can Be Considered the Queen Function of the Fractional Calculus?",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "hilfer2019",
+      "type": "incollection",
+      "doi": "10.1515/9783110571622-003",
+      "title": "Mathematical and physical interpretations of fractional derivatives and integrals",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Mathematical and physical interpretations of fractional derivatives and integrals",
+      "crossref_type": "book-chapter"
+    },
+    {
+      "key": "lorenzo2008",
+      "type": "article",
+      "doi": "10.1115/1.2833585",
+      "title": "Initialization of Fractional-Order Operators and Fractional Differential Equations",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Initialization of Fractional-Order Operators and Fractional Differential Equations",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "sabatier2010",
+      "type": "article",
+      "doi": "10.1016/j.cnsns.2009.05.070",
+      "title": "How to impose physically coherent initial conditions to a fractional system?",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "How to impose physically coherent initial conditions to a fractional system?",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "trigeassou2012",
+      "type": "article",
+      "doi": "10.1016/j.camwa.2012.03.099",
+      "title": "State variables and transients of fractional order differential systems",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "State variables and transients of fractional order differential systems",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "angstmann2016",
+      "type": "article",
+      "doi": "10.1007/s11538-016-0151-7",
+      "title": "A Fractional Order Recovery {SIR} Model from a Stochastic Process",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "A Fractional Order Recovery SIR Model from a Stochastic Process",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "angstmann2017",
+      "type": "article",
+      "doi": "10.1137/21m1398549",
+      "title": "A General Framework for Fractional Order Compartment Models",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "A General Framework for Fractional Order Compartment Models",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "raue2009",
+      "type": "article",
+      "doi": "10.1093/bioinformatics/btp358",
+      "title": "Structural and practical identifiability analysis of partially observed dynamical models by exploiting the profile likelihood",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Structural and practical identifiability analysis of partially observed dynamical models by exploiting the profile likelihood",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "gutenkunst2007",
+      "type": "article",
+      "doi": "10.1371/journal.pcbi.0030189",
+      "title": "Universally Sloppy Parameter Sensitivities in Systems Biology Models",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Universally Sloppy Parameter Sensitivities in Systems Biology Models",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "munozgil2021",
+      "type": "article",
+      "doi": "10.1038/s41467-021-26320-w",
+      "title": "Objective comparison of methods to decode anomalous diffusion",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Objective comparison of methods to decode anomalous diffusion",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "seckler2022",
+      "type": "article",
+      "doi": "10.1038/s41467-022-34305-6",
+      "title": "Bayesian deep learning for error estimation in the analysis of anomalous diffusion",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Bayesian deep learning for error estimation in the analysis of anomalous diffusion",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "brunton2016",
+      "type": "article",
+      "doi": "10.1073/pnas.1517384113",
+      "title": "Discovering governing equations from data by sparse identification of nonlinear dynamical systems",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Discovering governing equations from data by sparse identification of nonlinear dynamical systems",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "raissi2019",
+      "type": "article",
+      "doi": "10.1016/j.jcp.2018.10.045",
+      "title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "lu2021",
+      "type": "article",
+      "doi": "10.1038/s42256-021-00302-5",
+      "title": "Learning nonlinear operators via {DeepONet} based on the universal approximation theorem of operators",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "karniadakis2021",
+      "type": "article",
+      "doi": "10.1038/s42254-021-00314-5",
+      "title": "Physics-informed machine learning",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Physics-informed machine learning",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "you2021",
+      "type": "article",
+      "doi": "10.1016/j.cma.2020.113553",
+      "title": "Data-driven learning of nonlocal physics from high-fidelity synthetic data",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Data-driven learning of nonlocal physics from high-fidelity synthetic data",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "cong2023",
+      "type": "article",
+      "doi": "10.3934/dcdsb.2022064",
+      "title": "Semigroup property of fractional differential operators and its applications",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Semigroup property of fractional differential operators and its applications",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "tarasov2025",
+      "type": "article",
+      "doi": "10.1016/j.cnsns.2025.109057",
+      "title": "(Non)Commutativity and associativity of general fractional derivatives with different {Sonin} kernels",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "(Non)Commutativity and associativity of general fractional derivatives with different Sonin kernels",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "li2023net",
+      "type": "article",
+      "doi": "10.23967/j.rimni.2024.06.003",
+      "title": "Research on the synchronization control of fractional-order complex networks based on switching topology",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Research on the Synchronization Control of Fractional-Order Complex Networks Based on Switching Topology",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "wang2026net",
+      "type": "article",
+      "doi": "10.1016/j.chaos.2026.118317",
+      "title": "Successive lag quasi-synchronization of fractional-order dynamical networks",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Successive lag quasi-synchronization of fractional-order dynamical networks",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "krejcar2026",
+      "type": "article",
+      "doi": "10.1016/j.apm.2025.116623",
+      "title": "Review of the applications of different fractional models in engineering",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Review of the applications of different fractional models in engineering",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "sun2019",
+      "type": "article",
+      "doi": "10.1515/fca-2019-0003",
+      "title": "A Review on Variable-Order Fractional Differential Equations: Mathematical Foundations, Physical Models, Numerical Methods and Applications",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "A Review on Variable-Order Fractional Differential Equations: Mathematical Foundations, Physical Models, Numerical Methods and Applications",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "chechkin2002",
+      "type": "article",
+      "doi": "10.1103/physreve.66.046129",
+      "title": "Retarding subdiffusion and accelerating superdiffusion governed by distributed-order fractional diffusion equations",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Retarding subdiffusion and accelerating superdiffusion governed by distributed-order fractional diffusion equations",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "franzke2020",
+      "type": "article",
+      "doi": "10.1029/2019rg000657",
+      "title": "The Structure of Climate Variability Across Scales",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "The Structure of Climate Variability Across Scales",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "chen2018",
+      "type": "inproceedings",
+      "doi": null,
+      "title": "Neural Ordinary Differential Equations",
+      "status": "no_doi",
+      "similarity": null,
+      "crossref_title": null
+    },
+    {
+      "key": "zaslavsky2002",
+      "type": "article",
+      "doi": "10.1016/S0370-1573(02)00331-9",
+      "title": "Chaos, fractional kinetics, and anomalous transport",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Chaos, fractional kinetics, and anomalous transport",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "wangli2015net",
+      "type": "article",
+      "doi": "10.1016/j.physa.2015.02.051",
+      "title": "Synchronization of fractional order complex dynamical networks",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Synchronization of fractional order complex dynamical networks",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "quan2017net",
+      "type": "article",
+      "doi": "10.1109/JAS.2016.7510142",
+      "title": "Decentralized Adaptive Strategies for Synchronization of Fractional-order Complex Networks",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Decentralized adaptive strategies for synchronization of fractional-order complex networks",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "fang2018net",
+      "type": "article",
+      "doi": "10.1016/j.physa.2017.08.050",
+      "title": "Synchronization of fractional-order linear complex networks with directed coupling topology",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Synchronization of fractional-order linear complex networks with directed coupling topology",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "montroll1965",
+      "type": "article",
+      "doi": "10.1063/1.1704269",
+      "title": "Random Walks on Lattices. {II}",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Random Walks on Lattices. II",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "mandelbrot1968",
+      "type": "article",
+      "doi": "10.1137/1010093",
+      "title": "Fractional {Brownian} Motions, Fractional Noises and Applications",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Fractional Brownian Motions, Fractional Noises and Applications",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "nakajima1958",
+      "type": "article",
+      "doi": "10.1143/PTP.20.948",
+      "title": "On Quantum Theory of Transport Phenomena",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "On Quantum Theory of Transport Phenomena",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "zwanzig1960",
+      "type": "article",
+      "doi": "10.1063/1.1731409",
+      "title": "Ensemble Method in the Theory of Irreversibility",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Ensemble Method in the Theory of Irreversibility",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "caputofabrizio2015",
+      "type": "article",
+      "doi": null,
+      "title": "A new Definition of Fractional Derivative without Singular Kernel",
+      "status": "no_doi",
+      "similarity": null,
+      "crossref_title": null
+    },
+    {
+      "key": "atangana2016",
+      "type": "article",
+      "doi": "10.2298/TSCI160111018A",
+      "title": "New fractional derivatives with nonlocal and non-singular kernel: Theory and application to heat transfer model",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "New fractional derivatives with nonlocal and non-singular kernel: Theory and application to heat transfer model",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "bel2005",
+      "type": "article",
+      "doi": "10.1103/PhysRevLett.94.240602",
+      "title": "Weak Ergodicity Breaking in the Continuous-Time Random Walk",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Weak Ergodicity Breaking in the Continuous-Time Random Walk",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "deng2009",
+      "type": "article",
+      "doi": "10.1103/PhysRevE.79.011112",
+      "title": "Ergodic properties of fractional {Brownian--Langevin} motion",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Ergodic properties of fractional Brownian-Langevin motion",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "schulz2014",
+      "type": "article",
+      "doi": "10.1103/PhysRevX.4.011028",
+      "title": "Aging Renewal Theory and Application to Random Walks",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Aging Renewal Theory and Application to Random Walks",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "beck2003",
+      "type": "article",
+      "doi": "10.1016/S0378-4371(03)00019-0",
+      "title": "Superstatistics",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Superstatistics",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "michalet2010",
+      "type": "article",
+      "doi": "10.1103/PhysRevE.82.041914",
+      "title": "Mean square displacement analysis of single-particle trajectories with localization error: {Brownian} motion in an isotropic medium",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Mean square displacement analysis of single-particle trajectories with localization error: Brownian motion in an isotropic medium",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "berglund2010",
+      "type": "article",
+      "doi": "10.1103/PhysRevE.82.011917",
+      "title": "Statistics of camera-based single-particle tracking",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Statistics of camera-based single-particle tracking",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "vestergaard2014",
+      "type": "article",
+      "doi": "10.1103/PhysRevE.89.022726",
+      "title": "Optimal estimation of diffusion coefficients from single-particle trajectories",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Optimal estimation of diffusion coefficients from single-particle trajectories",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "zaburdaev2015",
+      "type": "article",
+      "doi": "10.1103/RevModPhys.87.483",
+      "title": "L\\'evy walks",
+      "status": "verified",
+      "similarity": 0.952,
+      "crossref_title": "Lévy walks",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "meerschaert2013",
+      "type": "article",
+      "doi": "10.1016/j.spl.2013.06.016",
+      "title": "Tempered fractional {Brownian} motion",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Tempered fractional Brownian motion",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "podlubny1999",
+      "type": "book",
+      "doi": "10.1016/S0076-5392(99)X8001-5",
+      "title": "Fractional Differential Equations: An Introduction to Fractional Derivatives, Fractional Differential Equations, to Methods of Their Solution and Some of Their Applications",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Fractional Differential Equations - An Introduction to Fractional Derivatives, Fractional Differential Equations, to Methods of their Solution and some of their Applications",
+      "crossref_type": "edited-book"
+    },
+    {
+      "key": "kilbas2006",
+      "type": "book",
+      "doi": "10.1016/S0304-0208(06)X8001-5",
+      "title": "Theory and Applications of Fractional Differential Equations",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Theory and Applications of Fractional Differential Equations",
+      "crossref_type": "edited-book"
+    },
+    {
+      "key": "huet1963",
+      "type": "phdthesis",
+      "doi": null,
+      "title": "\\'Etude par une m\\'ethode d'imp\\'edance du comportement visco\\'elastique des mat\\'eriaux hydrocarbon\\'es",
+      "status": "no_doi",
+      "similarity": null,
+      "crossref_title": null
+    },
+    {
+      "key": "olard2003",
+      "type": "article",
+      "doi": "10.1080/14680629.2003.9689946",
+      "title": "General ``{2S2P1D}'' Model and Relation Between the Linear Viscoelastic Behaviours of Bituminous Binders and Mixes",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "General “2S2P1D” Model and Relation Between the Linear Viscoelastic Behaviours of Bituminous Binders and Mixes",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "booij1982",
+      "type": "article",
+      "doi": "10.1007/BF01520701",
+      "title": "Generalization of {Kramers--Kronig} transforms and some approximations of relations between viscoelastic quantities",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Generalization of Kramers-Kronig transforms and some approximations of relations between viscoelastic quantities",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "vangurp1998",
+      "type": "article",
+      "doi": null,
+      "title": "Time-temperature superposition for polymeric blends",
+      "status": "no_doi",
+      "similarity": null,
+      "crossref_title": null
+    },
+    {
+      "key": "jaishankar2013",
+      "type": "article",
+      "doi": "10.1098/rspa.2012.0284",
+      "title": "Power-law rheology in the bulk and at the interface: quasi-properties and fractional constitutive equations",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Power-law rheology in the bulk and at the interface: quasi-properties and fractional constitutive equations",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "bonfanti2020",
+      "type": "article",
+      "doi": "10.1039/D0SM00354A",
+      "title": "Fractional viscoelastic models for power-law materials",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Fractional viscoelastic models for power-law materials",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "iwanski2021",
+      "type": "article",
+      "doi": "10.3390/ma14112803",
+      "title": "Effects of the Water-Based Foaming Process on the Basic and Rheological Properties of Bitumen 70/100",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Effects of the Water-Based Foaming Process on the Basic and Rheological Properties of Bitumen 70/100",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "robins2000",
+      "type": "article",
+      "doi": "10.2307/2669750",
+      "title": "Asymptotic Distribution of {P} Values in Composite Null Models",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Asymptotic Distribution of P Values in Composite Null Models",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "bayarri2000",
+      "type": "article",
+      "doi": "10.2307/2669749",
+      "title": "{P} Values for Composite Null Models",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "P Values for Composite Null Models",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "beran1988",
+      "type": "article",
+      "doi": "10.1080/01621459.1988.10478649",
+      "title": "Prepivoting Test Statistics: A Bootstrap View of Asymptotic Refinements",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Prepivoting Test Statistics: A Bootstrap View of Asymptotic Refinements",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "honerkamp1989",
+      "type": "article",
+      "doi": "10.1021/ma00201a036",
+      "title": "Determination of the relaxation spectrum by a regularization method",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Determination of the relaxation spectrum by a regularization method",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "baumgaertel1989",
+      "type": "article",
+      "doi": "10.1007/BF01332922",
+      "title": "Determination of discrete relaxation and retardation time spectra from dynamic mechanical data",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Determination of discrete relaxation and retardation time spectra from dynamic mechanical data",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "davies1997",
+      "type": "article",
+      "doi": "10.1016/S0377-0257(97)00056-6",
+      "title": "Sampling localization in determining the relaxation spectrum",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Sampling localization in determining the relaxation spectrum",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "kepten2015",
+      "type": "article",
+      "doi": "10.1371/journal.pone.0117722",
+      "title": "Guidelines for the Fitting of Anomalous Diffusion Mean Square Displacement Graphs from Single Particle Tracking Experiments",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Guidelines for the Fitting of Anomalous Diffusion Mean Square Displacement Graphs from Single Particle Tracking Experiments",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "munozgil2025",
+      "type": "article",
+      "doi": "10.1038/s41467-025-61949-x",
+      "title": "Quantitative evaluation of methods to analyze motion changes in single-particle experiments",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Quantitative evaluation of methods to analyze motion changes in single-particle experiments",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "jeon2014",
+      "type": "article",
+      "doi": "10.1039/C4CP02019G",
+      "title": "Scaled {Brownian} motion: a paradoxical process with a time dependent diffusivity for the description of anomalous diffusion",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Scaled Brownian motion: a paradoxical process with a time dependent diffusivity for the description of anomalous diffusion",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "wilson1927",
+      "type": "article",
+      "doi": "10.1080/01621459.1927.10502953",
+      "title": "Probable Inference, the Law of Succession, and Statistical Inference",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Probable Inference, the Law of Succession, and Statistical Inference",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "havriliak1967",
+      "type": "article",
+      "doi": "10.1016/0032-3861(67)90021-3",
+      "title": "A complex plane representation of dielectric and mechanical relaxation processes in some polymers",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "A complex plane representation of dielectric and mechanical relaxation processes in some polymers",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "williams1955",
+      "type": "article",
+      "doi": "10.1021/ja01619a008",
+      "title": "The Temperature Dependence of Relaxation Mechanisms in Amorphous Polymers and Other Glass-forming Liquids",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "The Temperature Dependence of Relaxation Mechanisms in Amorphous Polymers and Other Glass-forming Liquids",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "sayegh1967",
+      "type": "inproceedings",
+      "doi": null,
+      "title": "Viscoelastic Properties of Bituminous Mixtures",
+      "status": "no_doi",
+      "similarity": null,
+      "crossref_title": null
+    },
+    {
+      "key": "sabzikar2015",
+      "type": "article",
+      "doi": "10.1016/j.jcp.2014.04.024",
+      "title": "Tempered fractional calculus",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Tempered fractional calculus",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "safdari2015",
+      "type": "article",
+      "doi": "10.1103/PhysRevE.91.042107",
+      "title": "Aging scaled {Brownian} motion",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Aging scaled Brownian motion",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "bertin2003",
+      "type": "article",
+      "doi": "10.1103/PhysRevE.67.026128",
+      "title": "Subdiffusion and localization in the one-dimensional trap model",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Subdiffusion and localization in the one-dimensional trap model",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "daviesharte1987",
+      "type": "article",
+      "doi": "10.1093/biomet/74.1.95",
+      "title": "Tests for {Hurst} effect",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Tests for Hurst effect",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "levinson1946",
+      "type": "article",
+      "doi": "10.1002/sapm1946251261",
+      "title": "The {Wiener} {(Root Mean Square)} Error Criterion in Filter Design and Prediction",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "The Wiener (Root Mean Square) Error Criterion in Filter Design and Prediction",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "durbin1960",
+      "type": "article",
+      "doi": "10.2307/1401322",
+      "title": "The Fitting of Time-Series Models",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "The Fitting of Time-Series Models",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "heinig1984",
+      "type": "book",
+      "doi": "10.1007/978-3-0348-6241-7",
+      "title": "Algebraic Methods for {Toeplitz}-like Matrices and Operators",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Algebraic Methods for Toeplitz-like Matrices and Operators",
+      "crossref_type": "book"
+    }
+  ]
+}

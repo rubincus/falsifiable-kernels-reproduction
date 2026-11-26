@@ -1,0 +1,258 @@
+{
+  "declarations_all_hold": true,
+  "environment": {
+    "matplotlib": "3.11.1",
+    "numpy": "2.4.6",
+    "python": "3.12.10",
+    "quick": false,
+    "scipy": "1.18.0",
+    "seed": 20260825
+  },
+  "note": "the panel is restricted at each N to the statistics that exist there; the ergodicity-breaking parameter is a between-trajectory variance and the kurtosis is taken over the trajectory ensemble, so neither carries information at N = 1",
+  "panel_advantage_max": 0.27078036723163845,
+  "protocol": {
+    "alpha": 0.7,
+    "cross_validation": "5-fold stratified, pooled predictions",
+    "ensemble_statistics": {
+      "kurtosis": 3,
+      "log_eb": 2
+    },
+    "interval": "percentile bootstrap over experiments, 200 resamples",
+    "n_experiments_per_family": 240,
+    "n_step": 1024,
+    "seed": 20260825,
+    "sigma_loc": 0.0,
+    "sizes": [
+      1,
+      2,
+      5,
+      10,
+      20,
+      50,
+      100
+    ]
+  },
+  "rows": [
+    {
+      "best_single": 0.47069746376811594,
+      "best_single_name": "ta_slope",
+      "declaration_holds": true,
+      "feature_availability": {
+        "ageing": 0.89375,
+        "ea_slope": 0.996875,
+        "kurtosis": 0.0,
+        "log_eb": 1.0,
+        "ta_slope": 1.0
+      },
+      "features_declared": [
+        "ea_slope",
+        "ta_slope",
+        "ageing"
+      ],
+      "features_degenerate_observed": [
+        "log_eb",
+        "kurtosis"
+      ],
+      "msd_feature_used": "ea_slope",
+      "msd_only": 0.33795289855072463,
+      "n_experiments_per_family": 240,
+      "n_kept": 858,
+      "n_traj": 1,
+      "panel": 0.5421648550724638,
+      "panel_advantage": 0.07146739130434787,
+      "panel_high": 0.5639925694783094,
+      "panel_low": 0.5197142214526852,
+      "panel_untransformed": 0.25,
+      "transform_gain": 0.2921648550724638
+    },
+    {
+      "best_single": 0.5386289267015707,
+      "best_single_name": "ta_slope",
+      "declaration_holds": true,
+      "feature_availability": {
+        "ageing": 0.9489583333333333,
+        "ea_slope": 1.0,
+        "kurtosis": 0.9729166666666667,
+        "log_eb": 1.0,
+        "ta_slope": 1.0
+      },
+      "features_declared": [
+        "ea_slope",
+        "ta_slope",
+        "log_eb",
+        "ageing"
+      ],
+      "features_degenerate_observed": [
+        "kurtosis"
+      ],
+      "msd_feature_used": "ea_slope",
+      "msd_only": 0.33880890052356016,
+      "n_experiments_per_family": 240,
+      "n_kept": 911,
+      "n_traj": 2,
+      "panel": 0.6607766143106457,
+      "panel_advantage": 0.12214768760907502,
+      "panel_high": 0.6849221192626503,
+      "panel_low": 0.6317891956551858,
+      "panel_untransformed": 0.5989583333333334,
+      "transform_gain": 0.061818280977312345
+    },
+    {
+      "best_single": 0.5667549435028248,
+      "best_single_name": "log_eb",
+      "declaration_holds": true,
+      "feature_availability": {
+        "ageing": 0.996875,
+        "ea_slope": 1.0,
+        "kurtosis": 0.9989583333333333,
+        "log_eb": 1.0,
+        "ta_slope": 1.0
+      },
+      "features_declared": [
+        "ea_slope",
+        "ta_slope",
+        "log_eb",
+        "ageing",
+        "kurtosis"
+      ],
+      "features_degenerate_observed": [],
+      "msd_feature_used": "ea_slope",
+      "msd_only": 0.3453389830508474,
+      "n_experiments_per_family": 240,
+      "n_kept": 956,
+      "n_traj": 5,
+      "panel": 0.8375353107344633,
+      "panel_advantage": 0.27078036723163845,
+      "panel_high": 0.8592799119027835,
+      "panel_low": 0.8159489503418523,
+      "panel_untransformed": 0.8060843793584379,
+      "transform_gain": 0.03145093137602539
+    },
+    {
+      "best_single": 0.6447916666666667,
+      "best_single_name": "log_eb",
+      "declaration_holds": true,
+      "feature_availability": {
+        "ageing": 1.0,
+        "ea_slope": 1.0,
+        "kurtosis": 1.0,
+        "log_eb": 1.0,
+        "ta_slope": 1.0
+      },
+      "features_declared": [
+        "ea_slope",
+        "ta_slope",
+        "log_eb",
+        "ageing",
+        "kurtosis"
+      ],
+      "features_degenerate_observed": [],
+      "msd_feature_used": "ea_slope",
+      "msd_only": 0.40520833333333334,
+      "n_experiments_per_family": 240,
+      "n_kept": 960,
+      "n_traj": 10,
+      "panel": 0.884375,
+      "panel_advantage": 0.23958333333333337,
+      "panel_high": 0.9029363597573357,
+      "panel_low": 0.8656324567039149,
+      "panel_untransformed": 0.8833333333333333,
+      "transform_gain": 0.0010416666666667185
+    },
+    {
+      "best_single": 0.7208333333333334,
+      "best_single_name": "log_eb",
+      "declaration_holds": true,
+      "feature_availability": {
+        "ageing": 1.0,
+        "ea_slope": 1.0,
+        "kurtosis": 1.0,
+        "log_eb": 1.0,
+        "ta_slope": 1.0
+      },
+      "features_declared": [
+        "ea_slope",
+        "ta_slope",
+        "log_eb",
+        "ageing",
+        "kurtosis"
+      ],
+      "features_degenerate_observed": [],
+      "msd_feature_used": "ea_slope",
+      "msd_only": 0.4354166666666667,
+      "n_experiments_per_family": 240,
+      "n_kept": 960,
+      "n_traj": 20,
+      "panel": 0.9322916666666666,
+      "panel_advantage": 0.2114583333333332,
+      "panel_high": 0.9433130086162632,
+      "panel_low": 0.9204979648082936,
+      "panel_untransformed": 0.928125,
+      "transform_gain": 0.004166666666666652
+    },
+    {
+      "best_single": 0.7677083333333334,
+      "best_single_name": "log_eb",
+      "declaration_holds": true,
+      "feature_availability": {
+        "ageing": 1.0,
+        "ea_slope": 1.0,
+        "kurtosis": 1.0,
+        "log_eb": 1.0,
+        "ta_slope": 1.0
+      },
+      "features_declared": [
+        "ea_slope",
+        "ta_slope",
+        "log_eb",
+        "ageing",
+        "kurtosis"
+      ],
+      "features_degenerate_observed": [],
+      "msd_feature_used": "ea_slope",
+      "msd_only": 0.48541666666666666,
+      "n_experiments_per_family": 240,
+      "n_kept": 960,
+      "n_traj": 50,
+      "panel": 0.9729166666666667,
+      "panel_advantage": 0.20520833333333321,
+      "panel_high": 0.9808110338289971,
+      "panel_low": 0.9639254050990828,
+      "panel_untransformed": 0.9760416666666667,
+      "transform_gain": -0.0031250000000000444
+    },
+    {
+      "best_single": 0.83125,
+      "best_single_name": "log_eb",
+      "declaration_holds": true,
+      "feature_availability": {
+        "ageing": 1.0,
+        "ea_slope": 1.0,
+        "kurtosis": 1.0,
+        "log_eb": 1.0,
+        "ta_slope": 1.0
+      },
+      "features_declared": [
+        "ea_slope",
+        "ta_slope",
+        "log_eb",
+        "ageing",
+        "kurtosis"
+      ],
+      "features_degenerate_observed": [],
+      "msd_feature_used": "ea_slope",
+      "msd_only": 0.53125,
+      "n_experiments_per_family": 240,
+      "n_kept": 960,
+      "n_traj": 100,
+      "panel": 0.9885416666666667,
+      "panel_advantage": 0.1572916666666666,
+      "panel_high": 0.9938961441413607,
+      "panel_low": 0.9816888138218632,
+      "panel_untransformed": 0.9875,
+      "transform_gain": 0.0010416666666666075
+    }
+  ],
+  "smallest_n_with_panel_advantage": 1,
+  "wall_clock_seconds": 23.0
+}

@@ -1,0 +1,441 @@
+{
+  "alpha_target": 0.7,
+  "consistency_band_z": 3.0,
+  "families": [
+    "CTRW",
+    "fBm",
+    "SBM",
+    "DD"
+  ],
+  "features": [
+    "ea_slope",
+    "ta_slope",
+    "log_eb",
+    "ageing",
+    "kurtosis"
+  ],
+  "holdout_consistency": 0.9937106918238994,
+  "n_experiments_per_family": 240,
+  "n_folds": 5,
+  "n_kept_experiments": 960,
+  "n_steps": 1024,
+  "n_trajectories": 100,
+  "out_of_catalogue": {
+    "by_family": {
+      "CTRW_fBm_mixture": {
+        "fraction_max_posterior_gt_0.9": 0.8666666666666667,
+        "histogram_bins": [
+          0.0,
+          0.1,
+          0.2,
+          0.30000000000000004,
+          0.4,
+          0.5,
+          0.6000000000000001,
+          0.7000000000000001,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "histogram_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          2,
+          2,
+          5,
+          104
+        ],
+        "mean_max_posterior": 0.9527977224339227,
+        "n_experiments": 120,
+        "predicted_catalogue_counts": {
+          "CTRW": 107,
+          "DD": 13,
+          "SBM": 0,
+          "fBm": 0
+        }
+      },
+      "fBm_smooth_trend": {
+        "fraction_max_posterior_gt_0.9": 1.0,
+        "histogram_bins": [
+          0.0,
+          0.1,
+          0.2,
+          0.30000000000000004,
+          0.4,
+          0.5,
+          0.6000000000000001,
+          0.7000000000000001,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "histogram_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          120
+        ],
+        "mean_max_posterior": 1.0,
+        "n_experiments": 120,
+        "predicted_catalogue_counts": {
+          "CTRW": 0,
+          "DD": 0,
+          "SBM": 0,
+          "fBm": 120
+        }
+      },
+      "tempered_CTRW": {
+        "fraction_max_posterior_gt_0.9": 0.6666666666666666,
+        "histogram_bins": [
+          0.0,
+          0.1,
+          0.2,
+          0.30000000000000004,
+          0.4,
+          0.5,
+          0.6000000000000001,
+          0.7000000000000001,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "histogram_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          10,
+          10,
+          9,
+          80
+        ],
+        "mean_max_posterior": 0.884323694073661,
+        "n_experiments": 120,
+        "predicted_catalogue_counts": {
+          "CTRW": 38,
+          "DD": 82,
+          "SBM": 0,
+          "fBm": 0
+        }
+      }
+    },
+    "families": [
+      "tempered_CTRW",
+      "fBm_smooth_trend",
+      "CTRW_fBm_mixture"
+    ],
+    "fraction_max_posterior_gt_0.9": 0.8444444444444444,
+    "histogram_bins": [
+      0.0,
+      0.1,
+      0.2,
+      0.30000000000000004,
+      0.4,
+      0.5,
+      0.6000000000000001,
+      0.7000000000000001,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "histogram_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      18,
+      12,
+      12,
+      14,
+      304
+    ],
+    "mean_max_posterior": 0.9457071388358612,
+    "n_experiments_per_family": 120,
+    "warning": "High catalogue posterior is not evidence that an OOD generator belongs to that class."
+  },
+  "reserved_statistic": "ageing",
+  "ridge": 1e-06,
+  "runs": {
+    "ageing": {
+      "balanced_accuracy": 0.5416666666666667,
+      "confusion": [
+        [
+          103,
+          13,
+          121,
+          3
+        ],
+        [
+          0,
+          196,
+          13,
+          31
+        ],
+        [
+          56,
+          8,
+          169,
+          7
+        ],
+        [
+          5,
+          135,
+          48,
+          52
+        ]
+      ],
+      "ece_10_bin": 0.023128487626089735,
+      "log_loss": 0.9168032750860439,
+      "mean_confidence": 0.5443893602382973,
+      "per_class_accuracy": [
+        0.42916666666666664,
+        0.8166666666666667,
+        0.7041666666666667,
+        0.21666666666666667
+      ]
+    },
+    "ea_slope": {
+      "balanced_accuracy": 0.5197916666666667,
+      "confusion": [
+        [
+          75,
+          90,
+          70,
+          5
+        ],
+        [
+          63,
+          103,
+          73,
+          1
+        ],
+        [
+          49,
+          101,
+          86,
+          4
+        ],
+        [
+          0,
+          0,
+          5,
+          235
+        ]
+      ],
+      "ece_10_bin": 0.014352048022535115,
+      "log_loss": 0.8673339739814353,
+      "mean_confidence": 0.526753188576778,
+      "per_class_accuracy": [
+        0.3125,
+        0.42916666666666664,
+        0.35833333333333334,
+        0.9791666666666666
+      ]
+    },
+    "kurtosis": {
+      "balanced_accuracy": 0.459375,
+      "confusion": [
+        [
+          114,
+          5,
+          5,
+          116
+        ],
+        [
+          1,
+          82,
+          139,
+          18
+        ],
+        [
+          0,
+          87,
+          137,
+          16
+        ],
+        [
+          42,
+          30,
+          60,
+          108
+        ]
+      ],
+      "ece_10_bin": 0.05256557545221423,
+      "log_loss": 1.030058232702827,
+      "mean_confidence": 0.5074929936894799,
+      "per_class_accuracy": [
+        0.475,
+        0.3416666666666667,
+        0.5708333333333333,
+        0.45
+      ]
+    },
+    "log_eb": {
+      "balanced_accuracy": 0.846875,
+      "confusion": [
+        [
+          201,
+          0,
+          0,
+          39
+        ],
+        [
+          0,
+          221,
+          19,
+          0
+        ],
+        [
+          0,
+          21,
+          219,
+          0
+        ],
+        [
+          68,
+          0,
+          0,
+          172
+        ]
+      ],
+      "ece_10_bin": 0.0064470001180329615,
+      "log_loss": 0.34130323797633577,
+      "mean_confidence": 0.8411254395165526,
+      "per_class_accuracy": [
+        0.8375,
+        0.9208333333333333,
+        0.9125,
+        0.7166666666666667
+      ]
+    },
+    "panel": {
+      "balanced_accuracy": 0.9927083333333334,
+      "confusion": [
+        [
+          239,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          240,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          240,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          234
+        ]
+      ],
+      "ece_10_bin": 0.003358617359883705,
+      "log_loss": 0.023842854349407316,
+      "mean_confidence": 0.9944881001664622,
+      "per_class_accuracy": [
+        0.9958333333333333,
+        1.0,
+        1.0,
+        0.975
+      ]
+    },
+    "panel_no_ageing": {
+      "balanced_accuracy": 0.99375,
+      "confusion": [
+        [
+          238,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          240,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          240,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          236
+        ]
+      ],
+      "ece_10_bin": 0.0038731940568130195,
+      "log_loss": 0.02167770422828578,
+      "mean_confidence": 0.9937540177381867,
+      "per_class_accuracy": [
+        0.9916666666666667,
+        1.0,
+        1.0,
+        0.9833333333333333
+      ]
+    },
+    "ta_slope": {
+      "balanced_accuracy": 0.6625000000000001,
+      "confusion": [
+        [
+          75,
+          0,
+          118,
+          47
+        ],
+        [
+          0,
+          240,
+          0,
+          0
+        ],
+        [
+          30,
+          0,
+          174,
+          36
+        ],
+        [
+          19,
+          0,
+          74,
+          147
+        ]
+      ],
+      "ece_10_bin": 0.019673555114471834,
+      "log_loss": 0.7036909955395569,
+      "mean_confidence": 0.6585185991581886,
+      "per_class_accuracy": [
+        0.3125,
+        1.0,
+        0.725,
+        0.6125
+      ]
+    }
+  },
+  "seed": 20260811,
+  "sigma_loc": 0.0
+}

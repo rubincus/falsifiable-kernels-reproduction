@@ -1,0 +1,165 @@
+{
+  "environment": {
+    "matplotlib": "3.11.1",
+    "numpy": "2.4.6",
+    "python": "3.12.10",
+    "quick": false,
+    "scipy": "1.18.0",
+    "seed": 20260813
+  },
+  "largest_usable_rel_sigma_by_band": {
+    "1.0": 0.07,
+    "2.0": 0.15,
+    "3.0": 0.15
+  },
+  "protocol": {
+    "bands_decades": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "level": 0.01,
+    "model_under_test": "springpot",
+    "n_replicates": 400,
+    "noise_levels": [
+      0.02,
+      0.03,
+      0.05,
+      0.07,
+      0.1,
+      0.15
+    ],
+    "points_per_decade": 10,
+    "power_target": 0.9,
+    "seed": 20260813,
+    "truth": "2s2p1d_binder"
+  },
+  "rows": [
+    {
+      "bandwidth_decades": 1.0,
+      "n_points": 11,
+      "rel_sigma": 0.02,
+      "springpot_retained_fraction": 0.0,
+      "systematic_misfit_fraction": 0.1097164970859929
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "n_points": 11,
+      "rel_sigma": 0.03,
+      "springpot_retained_fraction": 0.0,
+      "systematic_misfit_fraction": 0.1097164970859929
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "n_points": 11,
+      "rel_sigma": 0.05,
+      "springpot_retained_fraction": 0.0,
+      "systematic_misfit_fraction": 0.10971649708599295
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "n_points": 11,
+      "rel_sigma": 0.07,
+      "springpot_retained_fraction": 0.005,
+      "systematic_misfit_fraction": 0.1097164970859929
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "n_points": 11,
+      "rel_sigma": 0.1,
+      "springpot_retained_fraction": 0.25,
+      "systematic_misfit_fraction": 0.10971649708599295
+    },
+    {
+      "bandwidth_decades": 1.0,
+      "n_points": 11,
+      "rel_sigma": 0.15,
+      "springpot_retained_fraction": 0.77,
+      "systematic_misfit_fraction": 0.10971649708599289
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "n_points": 21,
+      "rel_sigma": 0.02,
+      "springpot_retained_fraction": 0.0,
+      "systematic_misfit_fraction": 0.2422198754509555
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "n_points": 21,
+      "rel_sigma": 0.03,
+      "springpot_retained_fraction": 0.0,
+      "systematic_misfit_fraction": 0.24221987545095552
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "n_points": 21,
+      "rel_sigma": 0.05,
+      "springpot_retained_fraction": 0.0,
+      "systematic_misfit_fraction": 0.24221987545095552
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "n_points": 21,
+      "rel_sigma": 0.07,
+      "springpot_retained_fraction": 0.0,
+      "systematic_misfit_fraction": 0.24221987545095558
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "n_points": 21,
+      "rel_sigma": 0.1,
+      "springpot_retained_fraction": 0.0,
+      "systematic_misfit_fraction": 0.24221987545095552
+    },
+    {
+      "bandwidth_decades": 2.0,
+      "n_points": 21,
+      "rel_sigma": 0.15,
+      "springpot_retained_fraction": 0.0,
+      "systematic_misfit_fraction": 0.24221987545095552
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "n_points": 31,
+      "rel_sigma": 0.02,
+      "springpot_retained_fraction": 0.0,
+      "systematic_misfit_fraction": 0.40920007522249213
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "n_points": 31,
+      "rel_sigma": 0.03,
+      "springpot_retained_fraction": 0.0,
+      "systematic_misfit_fraction": 0.40920007522249213
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "n_points": 31,
+      "rel_sigma": 0.05,
+      "springpot_retained_fraction": 0.0,
+      "systematic_misfit_fraction": 0.40920007522249213
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "n_points": 31,
+      "rel_sigma": 0.07,
+      "springpot_retained_fraction": 0.0,
+      "systematic_misfit_fraction": 0.40920007522249213
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "n_points": 31,
+      "rel_sigma": 0.1,
+      "springpot_retained_fraction": 0.0,
+      "systematic_misfit_fraction": 0.40920007522249213
+    },
+    {
+      "bandwidth_decades": 3.0,
+      "n_points": 31,
+      "rel_sigma": 0.15,
+      "springpot_retained_fraction": 0.0,
+      "systematic_misfit_fraction": 0.40920007522249213
+    }
+  ]
+}

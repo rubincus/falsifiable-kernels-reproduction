@@ -1,0 +1,52 @@
+{
+ "monotone_in_bandwidth": false,
+ "note": "rejection rate against centred bandwidth, on the operator that generated the data, with the corrected magnitude-only ensemble.  The second column is the identifiability of the coordinate the magnitude channel leaves soft, measured on the same sweeps.",
+ "rate_vs_spread_correlation": -0.6595080914440219,
+ "rows": [
+  {
+   "decades": 6.0,
+   "log_tau_spread_decades": 4.317769607231519,
+   "n_points": 61,
+   "n_realisations": 40,
+   "rejection_high": 0.23052074380473897,
+   "rejection_low": 0.03957888759557486,
+   "rejection_rate": 0.1
+  },
+  {
+   "decades": 5.0,
+   "log_tau_spread_decades": 4.785600657608361,
+   "n_points": 50,
+   "n_realisations": 40,
+   "rejection_high": 0.165041708179252,
+   "rejection_low": 0.013820377146101098,
+   "rejection_rate": 0.05
+  },
+  {
+   "decades": 4.0,
+   "log_tau_spread_decades": 4.7221724421394065,
+   "n_points": 41,
+   "n_realisations": 40,
+   "rejection_high": 0.2907262603902003,
+   "rejection_low": 0.07061091708507435,
+   "rejection_rate": 0.15
+  },
+  {
+   "decades": 3.0,
+   "log_tau_spread_decades": 5.003606942837173,
+   "n_points": 30,
+   "n_realisations": 40,
+   "rejection_high": 0.08762453925039232,
+   "rejection_low": -6.938893903907228e-18,
+   "rejection_rate": 0.0
+  },
+  {
+   "decades": 2.0,
+   "log_tau_spread_decades": 5.002892028310122,
+   "n_points": 21,
+   "n_realisations": 40,
+   "rejection_high": 0.1288165948800778,
+   "rejection_low": 0.0044267174077949195,
+   "rejection_rate": 0.025
+  }
+ ]
+}

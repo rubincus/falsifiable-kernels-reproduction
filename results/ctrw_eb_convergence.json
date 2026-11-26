@@ -1,0 +1,52 @@
+{
+  "alpha": 0.7,
+  "environment": {
+    "matplotlib": "3.11.1",
+    "numpy": "2.4.6",
+    "python": "3.12.10",
+    "scipy": "1.18.0",
+    "seed": 20261123
+  },
+  "mittag_leffler_limit": 0.3293265535718142,
+  "rows": [
+    {
+      "lag_t_over_32": {
+        "bootstrap_se": 0.021382668783799966,
+        "eb": 0.5947389986541698,
+        "lag": 128
+      },
+      "n_steps": 4096,
+      "n_trajectories": 2000,
+      "unit_lag": {
+        "bootstrap_se": 0.012136306180836092,
+        "eb": 0.3878927662730432
+      }
+    },
+    {
+      "lag_t_over_32": {
+        "bootstrap_se": 0.020575344899175795,
+        "eb": 0.5964854087172899,
+        "lag": 512
+      },
+      "n_steps": 16384,
+      "n_trajectories": 2000,
+      "unit_lag": {
+        "bootstrap_se": 0.011297990761961573,
+        "eb": 0.35812863704641634
+      }
+    },
+    {
+      "lag_t_over_32": {
+        "bootstrap_se": 0.027826382453804477,
+        "eb": 0.56343501387379,
+        "lag": 2048
+      },
+      "n_steps": 65536,
+      "n_trajectories": 1000,
+      "unit_lag": {
+        "bootstrap_se": 0.015076078378940929,
+        "eb": 0.3346797593425654
+      }
+    }
+  ]
+}

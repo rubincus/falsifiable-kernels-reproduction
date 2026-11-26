@@ -1,0 +1,31 @@
+{
+  "attempted_on": "2026-08-10",
+  "command": "python scripts/verify_references.py",
+  "status": "resolved_after_network_returned",
+  "crossref_audit_overwritten": true,
+  "direct_probe": {
+    "doi": "10.12785/pfda/010201",
+    "endpoint": "https://api.crossref.org/works/10.12785/pfda/010201",
+    "timeout_seconds": 15,
+    "initial_status": "timeout",
+    "final_status": "HTTP 404 from Crossref and doi.org",
+    "publisher_pdf_confirms_printed_doi": true,
+    "bibliographic_action": "Replaced the inactive DOI field with the official publisher record URL."
+  },
+  "packaged_audit_status": {
+    "records": 75,
+    "with_doi": 74,
+    "verified": 74,
+    "failures": 0,
+    "current_bibliography_records": 92,
+    "current_records_with_doi": 89
+  },
+  "completed_audit_status": {
+    "records": 92,
+    "with_active_doi": 88,
+    "verified": 88,
+    "failures": 0,
+    "completed_on": "2026-08-10"
+  },
+  "required_action": "Authors should still inspect every citation in context before submission."
+}
