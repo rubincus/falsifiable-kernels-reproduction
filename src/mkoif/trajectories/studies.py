@@ -360,9 +360,9 @@ def _dd_common_random_replicate(
 def dd_central_convergence(substeps: tuple[int, ...] = (1, 8), seed_tag: int = 4242) -> dict:
     """Is the diffusing-diffusivity class converged *in the central experiment*?
 
-    The refinement study runs at the sweep configuration; the figure, the
-    signature matrix and the classifier run at the central one, and that is
-    where the question has to be settled.  Common random numbers make the
+    The refinement study runs at the sweep configuration; the figure and the
+    detailed observable values run at the central one, and that is where the
+    question has to be settled.  Common random numbers make the
     comparison paired, so the discretisation difference is resolved directly
     instead of being inferred from two independently seeded numbers.  Each
     observable is reported beside the Monte Carlo standard error the central

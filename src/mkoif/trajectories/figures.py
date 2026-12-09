@@ -43,7 +43,7 @@ def box(ax, x, y, w, h, text, face="#f2f4f7", edge="#222222", bold=False, size=8
 def figure_mkoif() -> None:
     columns = ["Mechanism", "Memory kernel", "Representation", "Observable", "Falsification test"]
     rows = [
-        ("Heavy-tailed waiting\ntimes (CTRW)", r"$K(t)\propto t^{-\alpha}$", "Caputo / RL", "Ageing; EB;\npropagator", "Renewal predictions\nfail?", "normal"),
+        ("Heavy-tailed waiting\ntimes (CTRW)", r"$\kappa(t)\propto t^{-\alpha}$", "Caputo / RL", "Ageing; EB;\npropagator", "Renewal predictions\nfail?", "normal"),
         ("Power-law friction\n(generalized Langevin)", r"$\gamma(t)\propto t^{-\beta}$", "fractional GLE", "Response and noise\ncorrelations", "Fluctuation–dissipation\ncompatible?", "normal"),
         ("Broad relaxation\nspectrum", "Mittag-Leffler /\nPrabhakar kernel", "Prabhakar-type", "Relaxation\nspectrum", "Spectrum\nnon-negative?", "normal"),
         ("Hamiltonian chaos\n(sticking and recurrence)", "Algebraic recurrence /\neffective memory", "Fractional kinetic\nlimit", "Recurrence; Lévy-walk\nscaling", "Recurrence and coupling\npredictions fail?", "blue"),

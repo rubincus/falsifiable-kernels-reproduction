@@ -2,9 +2,14 @@
 
 ## Random streams
 
-- Root seed 20260807 via NumPy SeedSequence; degeneracy and identifiability
-  use independent child streams; DD refinement and the selection study seed
-  each cell/family independently.
+- Root seed 20260807 via NumPy SeedSequence for the degeneracy and
+  identifiability experiments (independent child streams), the robustness sweep
+  (declared seeds) and the DD refinement (each replicate seeded independently).
+- The other studies declare their own root seeds: selection 20260811, battery
+  20260812, open set 20260814, pooled transfer 20260815, sample size 20260825,
+  joint noise-aware likelihood 20261209, CTRW counting function 20261210; the
+  viscoelastic studies declare theirs in their scripts.  Within a study, cells
+  and families are seeded independently.
 
 ## Primary degeneracy experiment
 

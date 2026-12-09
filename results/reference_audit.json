@@ -1,9 +1,11 @@
 {
-  "bibliography": "paper\\references.bib",
-  "records": 120,
-  "with_doi": 115,
-  "verified": 115,
+  "bibliography": "paper/references.bib",
+  "records": 123,
+  "with_doi": 118,
+  "verified": 118,
   "failures": 0,
+  "threshold": 0.9,
+  "audit_date": "2026-12-09",
   "items": [
     {
       "key": "bingham1987",
@@ -43,6 +45,26 @@
       "status": "verified",
       "similarity": 1.0,
       "crossref_title": "Monte Carlo tests with nuisance parameters: A general approach to finite-sample inference and nonstandard asymptotics",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "bergerboos1994",
+      "type": "article",
+      "doi": "10.1080/01621459.1994.10476836",
+      "title": "{P} Values Maximized Over a Confidence Set for the Nuisance Parameter",
+      "status": "verified",
+      "similarity": 0.978,
+      "crossref_title": "<i>P</i>\n                    Values Maximized Over a Confidence Set for the Nuisance Parameter",
+      "crossref_type": "journal-article"
+    },
+    {
+      "key": "mainardi2014",
+      "type": "article",
+      "doi": "10.3934/dcdsb.2014.19.2267",
+      "title": "On Some Properties of the {Mittag-Leffler} Function $E_\\alpha(-t^\\alpha)$, Completely Monotone for $t>0$ with $0<\\alpha<1$",
+      "status": "verified",
+      "similarity": 0.995,
+      "crossref_title": "On some properties of the  Mittag-Leffler function $\\mathbf{E_\\alpha(-t^\\alpha)}$,\n      completely monotone for $\\mathbf{t&gt; 0}$ with  $\\mathbf{0&lt;\\alpha&lt;1}$",
       "crossref_type": "journal-article"
     },
     {
@@ -1199,6 +1221,16 @@
       "similarity": 1.0,
       "crossref_title": "Algebraic Methods for Toeplitz-like Matrices and Operators",
       "crossref_type": "book"
+    },
+    {
+      "key": "cherstvy2013",
+      "type": "article",
+      "doi": "10.1088/1367-2630/15/8/083039",
+      "title": "Anomalous diffusion and ergodicity breaking in heterogeneous diffusion processes",
+      "status": "verified",
+      "similarity": 1.0,
+      "crossref_title": "Anomalous diffusion and ergodicity breaking in heterogeneous diffusion processes",
+      "crossref_type": "journal-article"
     }
   ]
 }

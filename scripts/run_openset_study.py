@@ -61,6 +61,17 @@ def macros(study: dict) -> dict[str, str]:
     out["SelOpenNOod"] = str(protocol["n_ood_per_family"])
     out["SelOpenNTraj"] = str(N_TRAJ)
     out["SelOpenT"] = str(protocol["n_step"])
+    # Accuracy on the experiments the rule keeps, and the counts behind the
+    # abstention rates, as the article and the response letters quote them.
+    n_catalogue = protocol["n_test_per_family"] * len(protocol.get("families", openset.FAMILIES))
+    n_ood = protocol["n_ood_per_family"] * len(protocol.get("ood_families", openset.OOD_FAMILIES))
+    out["SelOpenAccRetained"] = f"{primary['closed_set']['accuracy_on_retained']:.3f}"
+    out["SelOpenHardAccRetained"] = f"{hard['closed_set']['accuracy_on_retained']:.3f}"
+    out["SelOpenHardAbstain"] = f"{100 * hard['closed_set']['abstention_rate']:.1f}"
+    out["SelOpenCatNTotal"] = str(n_catalogue)
+    out["SelOpenCatNAbstain"] = str(round(primary["open_set"]["catalogue_abstention_rate"] * n_catalogue))
+    out["SelOpenOodNTotal"] = str(n_ood)
+    out["SelOpenOodNAbstain"] = str(round(primary["open_set"]["ood_abstention_rate"] * n_ood))
     # Counts and Wilson intervals of the reserved falsifier in both conditions:
     # the primary condition gives its level, the hard one its power.
     for tag, block in (("", primary), ("Hard", hard)):

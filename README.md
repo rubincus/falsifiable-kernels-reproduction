@@ -58,6 +58,7 @@ a single macro can be checked in seconds.
 | `scripts/run_falsifier_generalisation.py` | sequential_mc_e.json, _f.json; numbers_falsifier_generalisation.tex | 1 h on 24 processes |
 | `scripts/make_viscoelastic_figures.py` | case-study figures | seconds |
 | `scripts/make_trajectory_figures.py` | trajectory figures and schematics from the stored results | seconds |
+| `scripts/verify_references.py` | reference_audit.json (online, Crossref); then `run_trajectory_study.py --macros` rewrites the reference counts | 1 min |
 
 The two analyses added in the first round of review -- the joint estimation
 of exponent, amplitude and localisation noise (`scripts/joint_noise_mle.py`)

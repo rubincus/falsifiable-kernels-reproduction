@@ -21,11 +21,12 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from mkoif.io import environment_record, save_json, write_macros  # noqa: E402
+from mkoif.io import environment_record, load_json, save_json, write_macros  # noqa: E402
 from mkoif.paths import SYNTHETIC_DATA, ensure_output_dirs  # noqa: E402
 from mkoif.viscoelastic import synthetic as syn  # noqa: E402
 from mkoif.viscoelastic.data import CreepCurve, IsothermSet, MasterCurve  # noqa: E402
 from mkoif.viscoelastic.falsifiers import van_gurp_palmen_test  # noqa: E402
+from mkoif.viscoelastic.sequential_mc import wilson  # noqa: E402
 from mkoif.viscoelastic.pipeline import analyse_material  # noqa: E402
 from mkoif.viscoelastic.spectra import (  # noqa: E402
     complete_monotonicity_report,
@@ -247,6 +248,16 @@ def macros(record: dict, controls: dict, sweep: dict) -> dict[str, str]:
     if complex_tts:
         out["VeVgpComplexChi"] = f"{complex_tts['statistic']:.1f}"
         out["VeVgpComplexMaxSep"] = f"{complex_tts['max_delta_separation_deg']:.2f}"
+    # The A5 false-alarm rate as a count with its Wilson interval, over the fresh
+    # null sweeps of the power study, so that its level is judged as every other
+    # level of the article is (added in the first round of review).
+    fresh = sweep["calibration"]["n_power_replicates"]
+    alarms = round(sweep["rows"][0]["negative_weight_power"] * fresh)
+    low, high = wilson(alarms, fresh)
+    out["VeAFiveNullFresh"] = str(fresh)
+    out["VeAFiveObservedFprCount"] = str(alarms)
+    out["VeAFiveObservedFprLo"] = f"{100 * low:.1f}"
+    out["VeAFiveObservedFprHi"] = f"{100 * high:.1f}"
     return out
 
 
@@ -263,8 +274,22 @@ def main() -> int:
         action="store_true",
         help="skip the synthetic positive/negative controls (implied for real data)",
     )
+    parser.add_argument(
+        "--macros",
+        action="store_true",
+        help="rewrite the macros from the stored results/viscoelastic_pipeline.json without rerunning",
+    )
     args = parser.parse_args()
     ensure_output_dirs()
+    if args.macros:
+        stored = load_json("viscoelastic_pipeline.json")
+        path = write_macros(
+            "numbers_viscoelastic_pipeline.tex",
+            macros(stored["material"], stored["controls"], stored["instrument_inertia_sweep"]),
+            "scripts/run_viscoelastic_pipeline.py",
+        )
+        print(f"wrote {path.name} from the stored results")
+        return 0
 
     synthetic_run = args.master_curve is None
     if synthetic_run:
