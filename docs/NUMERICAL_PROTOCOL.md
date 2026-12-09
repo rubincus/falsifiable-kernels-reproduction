@@ -139,3 +139,39 @@ Abstention rule, open-set metrics and a reserved falsifier scored on every case.
 - Two conditions: the primary one, and the hardest cell of a declared 2x2 grid
   over record length and localisation noise, so that the power on errors is
   measured on a sample large enough to mean something.
+
+## Joint noise-aware likelihood (first revision)
+
+- Root seed `SeedSequence(20261209)`, spawned into six children in the
+  battery's order (record length outer, noise inner), so that each condition is
+  generated exactly as in the battery but from an independent stream.
+- Design of the battery: fBm alpha=0.70; T in {256,1024,4096}; localization
+  sigma in {0,0.2}; 400 paths per condition.
+- Increment covariance `s^2 Gamma_H + sigma^2 M`, with `M` of first row
+  (2,-1,0,...). The amplitude `s^2` is profiled analytically; the ratio
+  `r = sigma^2 / s^2` is evaluated on {0} and 41 log-spaced values in [1e-4,1],
+  and an interior minimum is refined by the parabola through three points in
+  log r (a minimum at r=0, at 1e-4 or at 1 is kept). H uses the battery's grid,
+  point refinement and likelihood-ratio cutoff 3.841.
+- Noise estimate: read at the grid H of the profile minimum, with `s^2`
+  interpolated in log r by the same parabola; zero when the minimum is at r=0.
+- Oracle on the same paths: unit amplitude and true sigma fixed (in the clean
+  cells it therefore also fixes the amplitude, which the battery profiles).
+- Output: `results/joint_noise_mle.json` (summaries and per-trajectory
+  estimates), `numbers_joint_noise.tex` and `table_jointnoise.tex`.
+- Runner: `python scripts/joint_noise_mle.py`.
+
+## Finite-time counting function of the CTRW (first revision)
+
+- Root seed `SeedSequence(20261210)`, 60 children: 20 batches of 2000 renewal
+  paths for each alpha in {0.50,0.70,0.85}.
+- Waiting times `1 + rng.pareto(alpha)`, the unit-scale Pareto law of
+  `ctrw_paths`; n(t) counted on the integer times t <= 2048.
+- Slope: unweighted log-log OLS on integer times 32,...,2048, the rule of the
+  robustness sweep; also on 25 log-spaced times, to show the effect of the
+  fitting points. Jackknife standard error over the 20 batches.
+- Series: the non-vanishing terms, k(1-alpha) <= 1, of the expansion of the
+  counting function, and its first two terms plus the constant, fitted on the
+  same times.
+- Output: `results/ctrw_finite_time.json` and `numbers_ctrw_finite_time.tex`.
+- Runner: `python scripts/ctrw_finite_time.py`.

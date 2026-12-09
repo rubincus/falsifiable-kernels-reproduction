@@ -42,6 +42,8 @@ a single macro can be checked in seconds.
 | `scripts/run_pooled_study.py` | select_pooled.json; numbers_pooled.tex | minutes |
 | `scripts/run_sample_size_study.py` | select_sample_size.json; numbers_sample_size.tex | minutes |
 | `scripts/run_ctrw_eb_convergence.py` | ctrw_eb_convergence.json; numbers_ctrw_eb.tex | 5 s |
+| `scripts/ctrw_finite_time.py` | ctrw_finite_time.json; numbers_ctrw_finite_time.tex | seconds |
+| `scripts/joint_noise_mle.py` | joint_noise_mle.json; numbers_joint_noise.tex, table_jointnoise.tex | minutes on 20 processes |
 | `scripts/run_dd_gaussianity.py` | dd_gaussianity.json; numbers_dd_gaussianity.tex | 1 min |
 | `scripts/make_synthetic_data.py` | data/synthetic/*.csv | seconds |
 | `scripts/run_viscoelastic_synthetic.py` | viscoelastic_*.json (Q1, Q2, spacing, power); numbers_viscoelastic.tex | 70 min |
@@ -56,6 +58,16 @@ a single macro can be checked in seconds.
 | `scripts/run_falsifier_generalisation.py` | sequential_mc_e.json, _f.json; numbers_falsifier_generalisation.tex | 1 h on 24 processes |
 | `scripts/make_viscoelastic_figures.py` | case-study figures | seconds |
 | `scripts/make_trajectory_figures.py` | trajectory figures and schematics from the stored results | seconds |
+
+The two analyses added in the first round of review -- the joint estimation
+of exponent, amplitude and localisation noise (`scripts/joint_noise_mle.py`)
+and the finite-time counting function of the CTRW
+(`scripts/ctrw_finite_time.py`) -- first appear in tag `v9.1-mathematics`,
+with `tests/test_revision_analyses.py`, which checks their numerics against
+dense linear algebra and closed forms.  Their stored results were produced
+with Python 3.13.5, NumPy 2.1.3 and SciPy 1.15.3, as the two result files
+record; the joint study reuses the generator and the likelihood routines of
+the estimator battery, and its oracle rows reproduce in that environment.
 
 `docs/NUMERICAL_PROTOCOL.md` and `docs/VISCOELASTIC_PROTOCOL.md` fix the
 experimental settings; `docs/DATA_FORMATS.md` describes the reader for real
