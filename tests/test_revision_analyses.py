@@ -164,6 +164,60 @@ def test_series_coefficients_quoted_in_the_text() -> None:
     print("series coefficients                  OK")
 
 
+known = _script("joint_noise_known_sigma")
+
+
+def test_known_noise_profile_matches_dense_minimisation() -> None:
+    """Known sigma_loc, amplitude profiled: grid and parabola against a dense 1-D minimisation."""
+    from scipy.linalg import toeplitz
+    from scipy.optimize import minimize_scalar
+
+    n, hurst = 48, 0.35
+    for sigma in (0.0, 0.2):
+        rng = np.random.default_rng(20261213)
+        paths = fbm_paths(n, 6, rng, 0.7) + sigma * rng.normal(size=(6, n + 1))
+        increments = np.diff(paths, axis=1)
+        out = known.known_noise_objective(increments, sigma, np.array([hurst]))
+        unit_fgn = toeplitz(fgn_covariance(n, hurst, 0.0))
+        second_difference = toeplitz(np.r_[2.0, -1.0, np.zeros(n - 2)])
+        for i, row in enumerate(increments):
+
+            def neg2loglik(log_s2: float, row: np.ndarray = row) -> float:
+                matrix = math.exp(log_s2) * unit_fgn + sigma ** 2 * second_difference
+                _, logdet = np.linalg.slogdet(matrix)
+                return logdet + float(row @ np.linalg.solve(matrix, row))
+
+            best = minimize_scalar(neg2loglik, bounds=(math.log(0.05), math.log(20.0)),
+                                   method="bounded", options={"xatol": 1e-10})
+            # With sigma_loc = 0 the profile is analytic, s^2 = q / T, and is written,
+            # like the joint profile of joint_noise_mle.py, without the constant T.
+            profile = out["known"][i, 0] + (n if sigma == 0.0 else 0.0)
+            tolerance = 1e-8 if sigma == 0.0 else 0.02
+            assert abs(profile - best.fun) < tolerance, (sigma, i, profile, best.fun)
+            if sigma == 0.0:
+                continue
+            # The profile minimum must lie inside the amplitude grid for this design.
+            assert out["edge"][i, 0] == 0.0, (i, math.exp(best.x))
+    print("known-noise profile, dense           OK")
+
+
+def test_ageing_ratio_marks_immobile_windows() -> None:
+    """The exclusion rule of Sec. S4.2: an immobile later window gives a zero ratio,
+    an immobile initial window a finite ratio of order 1e300."""
+    from mkoif.trajectories.select import diagnostics
+
+    n = 256
+    base = np.cumsum(np.random.default_rng(7).normal(size=n + 1))[None, :]
+    later = base.copy()
+    later[:, n // 4: 3 * n // 8 + 1] = later[:, n // 4]
+    initial = base.copy()
+    initial[:, : n // 8 + 1] = initial[:, 0]
+    assert diagnostics(later)["ageing"] == 0.0
+    assert diagnostics(initial)["ageing"] > 1e200
+    assert 0.0 < diagnostics(base)["ageing"] < 1e200
+    print("ageing ratio and immobile windows    OK")
+
+
 if __name__ == "__main__":
     test_vectorised_durbin_levinson_matches_dense()
     test_profile_over_noise_ratio_matches_dense_likelihood()
@@ -171,4 +225,6 @@ if __name__ == "__main__":
     test_renewal_counts_on_constant_waits()
     test_renewal_counts_agree_with_the_generator()
     test_series_coefficients_quoted_in_the_text()
+    test_known_noise_profile_matches_dense_minimisation()
+    test_ageing_ratio_marks_immobile_windows()
     print("all revision-analysis tests passed")

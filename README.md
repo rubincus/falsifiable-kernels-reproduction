@@ -36,8 +36,10 @@ Every number in the manuscript is a LaTeX macro written by a script into
 number is typed by hand.  The files shipped here are the ones the submitted
 manuscript uses.  To check a result, copy `paper/sections/` aside, rerun the
 script, and compare.  Each script declares its seed (a module constant or the
-default of `--seed`), and every result file in `results/` records the seed and
-the versions of the numerical stack it was produced with.  Studies that
+default of `--seed`).  The result files written since the environment record
+was introduced carry the versions of the numerical stack they were produced
+with; for the earlier studies those versions are the ones in
+`results/environment.json`, the environment `requirements.txt` pins.  Studies that
 compare realisations spawn independent child seeds with
 `numpy.random.SeedSequence`, so a parallel run returns the same records as a
 serial one.  Scripts that take `--macros` (or `--tables`, for the estimator
@@ -52,9 +54,11 @@ a single macro can be checked in seconds.
 | `scripts/run_openset_study.py` | select_openset.json; numbers_openset.tex | minutes |
 | `scripts/run_pooled_study.py` | select_pooled.json; numbers_pooled.tex | minutes |
 | `scripts/run_sample_size_study.py` | select_sample_size.json; numbers_sample_size.tex | minutes |
+| `scripts/sample_size_diagnostics.py` | select_sample_size_diagnostics.json; numbers_sample_size_diagnostics.tex | 30 s |
 | `scripts/run_ctrw_eb_convergence.py` | ctrw_eb_convergence.json; numbers_ctrw_eb.tex | 5 s |
 | `scripts/ctrw_finite_time.py` | ctrw_finite_time.json; numbers_ctrw_finite_time.tex | seconds |
 | `scripts/joint_noise_mle.py` | joint_noise_mle.json; numbers_joint_noise.tex, table_jointnoise.tex | minutes on 20 processes |
+| `scripts/joint_noise_known_sigma.py` | joint_noise_known_sigma.json; numbers_joint_noise_known.tex | minutes on 16 processes |
 | `scripts/run_dd_gaussianity.py` | dd_gaussianity.json; numbers_dd_gaussianity.tex | 1 min |
 | `scripts/make_synthetic_data.py` | data/synthetic/*.csv | seconds |
 | `scripts/run_viscoelastic_synthetic.py` | viscoelastic_*.json (Q1, Q2, spacing, power); numbers_viscoelastic.tex | 70 min |
@@ -68,6 +72,7 @@ a single macro can be checked in seconds.
 | `scripts/run_sequential_mc.py` | sequential_mc_a.json to _d.json; numbers_sequential_mc.tex | 12 h |
 | `scripts/run_falsifier_generalisation.py` | sequential_mc_e.json, _f.json; numbers_falsifier_generalisation.tex | 1 h on 24 processes |
 | `scripts/make_viscoelastic_figures.py` | case-study figures | seconds |
+| `scripts/make_falsifier_audit_figure.py` | falsifier audit figure from the stored results | seconds |
 | `scripts/make_trajectory_figures.py` | trajectory figures and schematics from the stored results | seconds |
 | `scripts/verify_references.py` | reference_audit.json (online, Crossref); then `run_trajectory_study.py --macros` rewrites the reference counts | 1 min |
 
@@ -80,6 +85,19 @@ dense linear algebra and closed forms.  Their environment is the one pinned
 in `requirements-revision.txt` (see Environment above); the joint study reuses
 the generator and the likelihood routines of the estimator battery, and its
 oracle rows reproduce in that environment.
+
+Two further scripts first appear in tag `v9.1.2-mathematics`, both run in the
+environment of `requirements.txt` and both checking the stored results they
+build on before writing anything.  `scripts/joint_noise_known_sigma.py`
+evaluates, on the trajectories of the joint study, the likelihood with the
+localisation noise known and the amplitude estimated, the case an independent
+noise calibration provides; it recomputes the oracle and stops unless it
+matches the stored one.  `scripts/sample_size_diagnostics.py` reruns the
+N = 1, 2 and 5 experiments of the sample-size study, checks their balanced
+accuracies against the stored ones, and records which experiments the panels
+exclude and why, and what the single-trajectory panel recognises.
+`tests/test_revision_analyses.py` checks the first against a dense likelihood
+and the exclusion rule of the second on constructed paths.
 
 `docs/NUMERICAL_PROTOCOL.md` and `docs/VISCOELASTIC_PROTOCOL.md` fix the
 experimental settings; `docs/DATA_FORMATS.md` describes the reader for real

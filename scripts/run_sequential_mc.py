@@ -188,6 +188,8 @@ def macros() -> dict[str, str]:
             out[f"VeMcDesign{tag}Rate"] = f"{100 * rejections / total:.2f}"
             out[f"VeMcDesign{tag}Lo"] = f"{100 * low:.2f}"
             out[f"VeMcDesign{tag}Hi"] = f"{100 * high:.2f}"
+            # Observed rate over the declared level, as the text quotes it.
+            out[f"VeMcDesign{tag}Ratio"] = f"{rejections / total / ALPHA:.1f}"
         summary = data.get("summary")
         if summary:
             # The aggregate is the number the text may quote; a single cell is

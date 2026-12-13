@@ -177,6 +177,11 @@ def macros(
             ("VeOpDirBeta", "log_beta"),
         ):
             out[name] = f"{direction[key]:+.2f}"
+        # First-order change of log eta_0 = log(G_g beta tau) per unit step along
+        # the soft direction (G_e = 0): the sum of three unrounded components.
+        out["VeOpDirViscositySum"] = (
+            f"{direction['log_tau'] + direction['log_beta'] + direction['log_g_glassy']:+.3f}"
+        )
 
         out["VeOpNRep"] = str(operator["protocol"]["n_replicates"])
         out["VeOpDecades"] = f"{operator['protocol']['decades']:.0f}"

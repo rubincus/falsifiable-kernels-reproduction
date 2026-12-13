@@ -248,8 +248,12 @@ def run_study(
         panel = _balanced_accuracy(y_kept, out_of_fold)
         low, high = _bootstrap_interval(y_kept, out_of_fold, seed + 2, n_bootstrap)
 
-        # The untransformed panel, scored on the same experiments, so the cost of
-        # the reparameterisation is a measurement and not a claim.
+        # The untransformed panel, scored on the experiments whose untransformed
+        # features are finite -- a superset of the rows kept above, since a zero
+        # ratio is finite before the logarithm.  At N = 1 two experiments whose
+        # initial window does not move give ratios near 1e300 and this fit fails
+        # numerically (scripts/sample_size_diagnostics.py records it), so the
+        # difference is not reported as the effect of the transform.
         x_untransformed = x_raw[:, columns]
         keep_raw = np.all(np.isfinite(x_untransformed), axis=1)
         if keep_raw.sum() > 4 * 5:

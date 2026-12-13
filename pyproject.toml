@@ -8,7 +8,6 @@ version = "6.0.0.dev0"
 description = "Falsifiable fractional models: memory kernels, admissibility and identifiability in two domains"
 readme = "README.md"
 requires-python = ">=3.11"
-license = "MIT"
 keywords = [
     "fractional calculus",
     "anomalous diffusion",

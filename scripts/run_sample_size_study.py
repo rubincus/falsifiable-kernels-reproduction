@@ -55,9 +55,9 @@ def macros(study: dict, pooled: dict | None) -> dict[str, str]:
     one = rows[min(rows)]
     out["SelSizeSingleNameOne"] = one["best_single_name"].replace("_", " ")
     out["SelSizeEaAvail"] = f"{100 * one['feature_availability']['ea_slope']:.1f}\\,\\%"
-    out["SelSizeLogGainOne"] = f"{100 * one['transform_gain']:+.0f}"
-    if 2 in rows:
-        out["SelSizeLogGainTwo"] = f"{100 * rows[2]['transform_gain']:+.0f}"
+    # The stored transform_gain compares the two panels on different rows, and at
+    # N = 1 the untransformed fit fails numerically (sample_size_diagnostics.py),
+    # so it is recorded but not quoted.
     out["SelSizeDeclarationsHold"] = "yes" if study["declarations_all_hold"] else "no"
     # Experiments whose ageing ratio is not finite (a trajectory that does not
     # move in one of its two windows) are dropped; the text states how many.

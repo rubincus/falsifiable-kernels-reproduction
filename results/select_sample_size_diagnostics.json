@@ -1,0 +1,258 @@
+{
+  "ageing_ratio": "mean(aged^2) / max(mean(fresh^2), 1e-300); aged over [T/4, 3T/8], fresh over [0, T/8]",
+  "environment": {
+    "matplotlib": "3.11.1",
+    "numpy": "2.4.6",
+    "python": "3.12.10",
+    "scipy": "1.18.0",
+    "seed": 20260825
+  },
+  "protocol": {
+    "alpha": 0.7,
+    "cross_validation": "5-fold stratified, pooled predictions",
+    "ensemble_statistics": {
+      "kurtosis": 3,
+      "log_eb": 2
+    },
+    "interval": "percentile bootstrap over experiments, 200 resamples",
+    "n_experiments_per_family": 240,
+    "n_step": 1024,
+    "seed": 20260825,
+    "sigma_loc": 0.0,
+    "sizes": [
+      1,
+      2,
+      5,
+      10,
+      20,
+      50,
+      100
+    ]
+  },
+  "rows": [
+    {
+      "confusion_matrix": {
+        "counts": [
+          [
+            2,
+            15,
+            80,
+            41
+          ],
+          [
+            2,
+            222,
+            8,
+            8
+          ],
+          [
+            6,
+            10,
+            162,
+            62
+          ],
+          [
+            4,
+            25,
+            78,
+            133
+          ]
+        ],
+        "rows_true_columns_predicted": [
+          "CTRW",
+          "fBm",
+          "SBM",
+          "DD"
+        ]
+      },
+      "ctrw_correct": 2,
+      "ctrw_correct_with_initial_window_immobile": 2,
+      "ctrw_kept": 138,
+      "excluded_by_family": {
+        "CTRW": 102,
+        "DD": 0,
+        "SBM": 0,
+        "fBm": 0
+      },
+      "excluded_by_feature_and_family": {
+        "ageing": {
+          "CTRW": 102,
+          "DD": 0,
+          "SBM": 0,
+          "fBm": 0
+        },
+        "ea_slope": {
+          "CTRW": 3,
+          "DD": 0,
+          "SBM": 0,
+          "fBm": 0
+        },
+        "ta_slope": {
+          "CTRW": 0,
+          "DD": 0,
+          "SBM": 0,
+          "fBm": 0
+        }
+      },
+      "features_declared": [
+        "ea_slope",
+        "ta_slope",
+        "ageing"
+      ],
+      "initial_window_immobile_kept_by_family": {
+        "CTRW": 2,
+        "DD": 0,
+        "SBM": 0,
+        "fBm": 0
+      },
+      "later_window_immobile_by_family": {
+        "CTRW": 102,
+        "DD": 0,
+        "SBM": 0,
+        "fBm": 0
+      },
+      "n_kept": 858,
+      "n_traj": 1,
+      "panel": 0.5421648550724638,
+      "recall_by_family": {
+        "CTRW": 0.014492753623188406,
+        "DD": 0.5541666666666667,
+        "SBM": 0.675,
+        "fBm": 0.925
+      },
+      "untransformed_panel": {
+        "balanced_accuracy": 0.25,
+        "largest_ratio": 2.770099149771557e+300,
+        "n_rows": 957,
+        "numerical_warnings": [
+          "RuntimeWarning: invalid value encountered in slogdet",
+          "RuntimeWarning: overflow encountered in dot"
+        ],
+        "predicted_by_family": {
+          "CTRW": 957,
+          "DD": 0,
+          "SBM": 0,
+          "fBm": 0
+        }
+      }
+    },
+    {
+      "excluded_by_family": {
+        "CTRW": 49,
+        "DD": 0,
+        "SBM": 0,
+        "fBm": 0
+      },
+      "excluded_by_feature_and_family": {
+        "ageing": {
+          "CTRW": 49,
+          "DD": 0,
+          "SBM": 0,
+          "fBm": 0
+        },
+        "ea_slope": {
+          "CTRW": 0,
+          "DD": 0,
+          "SBM": 0,
+          "fBm": 0
+        },
+        "log_eb": {
+          "CTRW": 0,
+          "DD": 0,
+          "SBM": 0,
+          "fBm": 0
+        },
+        "ta_slope": {
+          "CTRW": 0,
+          "DD": 0,
+          "SBM": 0,
+          "fBm": 0
+        }
+      },
+      "features_declared": [
+        "ea_slope",
+        "ta_slope",
+        "log_eb",
+        "ageing"
+      ],
+      "initial_window_immobile_kept_by_family": {
+        "CTRW": 0,
+        "DD": 0,
+        "SBM": 0,
+        "fBm": 0
+      },
+      "later_window_immobile_by_family": {
+        "CTRW": 49,
+        "DD": 0,
+        "SBM": 0,
+        "fBm": 0
+      },
+      "n_kept": 911,
+      "n_traj": 2,
+      "panel": 0.6607766143106457
+    },
+    {
+      "excluded_by_family": {
+        "CTRW": 4,
+        "DD": 0,
+        "SBM": 0,
+        "fBm": 0
+      },
+      "excluded_by_feature_and_family": {
+        "ageing": {
+          "CTRW": 3,
+          "DD": 0,
+          "SBM": 0,
+          "fBm": 0
+        },
+        "ea_slope": {
+          "CTRW": 0,
+          "DD": 0,
+          "SBM": 0,
+          "fBm": 0
+        },
+        "kurtosis": {
+          "CTRW": 1,
+          "DD": 0,
+          "SBM": 0,
+          "fBm": 0
+        },
+        "log_eb": {
+          "CTRW": 0,
+          "DD": 0,
+          "SBM": 0,
+          "fBm": 0
+        },
+        "ta_slope": {
+          "CTRW": 0,
+          "DD": 0,
+          "SBM": 0,
+          "fBm": 0
+        }
+      },
+      "features_declared": [
+        "ea_slope",
+        "ta_slope",
+        "log_eb",
+        "ageing",
+        "kurtosis"
+      ],
+      "initial_window_immobile_kept_by_family": {
+        "CTRW": 0,
+        "DD": 0,
+        "SBM": 0,
+        "fBm": 0
+      },
+      "later_window_immobile_by_family": {
+        "CTRW": 3,
+        "DD": 0,
+        "SBM": 0,
+        "fBm": 0
+      },
+      "n_kept": 956,
+      "n_traj": 5,
+      "panel": 0.8375353107344633
+    }
+  ],
+  "study": "results/select_sample_size.json"
+}

@@ -164,7 +164,7 @@ def run_study(
         print("  simulating the pooled nuisance grid", flush=True)
     x, y, cells, index = simulate_pool(seed, n_experiments, progress=progress)
 
-    # In-distribution baseline: random stratified splits of the pooled data.
+    # In-distribution baseline: random 70/30 splits of the pooled data.
     # This is what "pooled but the condition is represented in training" gives,
     # and the gap to the held-out numbers is the transfer cost.
     rng = np.random.default_rng(seed + 1)
